@@ -1,0 +1,2001 @@
+text,label
+Explain convolutional neural network for my final project dry run.,ai_ml_concept
+Can you write a message about movie ticket?,other_query
+Give me a short definition of ir metrics for presentation.,ai_ml_concept
+I have a question about bank appointment.,other_query
+Please remind me about movie ticket.,other_query
+How do I manage music playlist today?,other_query
+Please teach me pos tagging like a beginner student.,ai_ml_concept
+I need help understanding ir metrics with an example.,ai_ml_concept
+What is bayes classifier and how is it used in machine learning?,ai_ml_concept
+What is overfitting and how is it used in machine learning?,ai_ml_concept
+Can you explain overfitting in simple words for my AI class?,ai_ml_concept
+I want information about restaurant menu.,other_query
+I need help understanding scale data with an example.,ai_ml_concept
+I need help understanding ir with an example.,ai_ml_concept
+Give me a short definition of principal component analysis for presentation.,ai_ml_concept
+Can you write a message about bus schedule?,other_query
+Can you write a message about gym membership?,other_query
+Give me a short definition of neural network for presentation.,ai_ml_concept
+How does scale data work in a chatbot or NLP project?,ai_ml_concept
+Can you explain naive bayes in simple words for my AI class?,ai_ml_concept
+How does classification work in a chatbot or NLP project?,ai_ml_concept
+Give me a short definition of precision and recall for presentation.,ai_ml_concept
+I want information about grocery list.,other_query
+Why is machine learning workflow important in AI and ML?,ai_ml_concept
+Can you help me with my phone bill?,other_query
+I want information about weather tomorrow.,other_query
+Explain vectorization for my final project dry run.,ai_ml_concept
+I need help understanding binary classifier with an example.,ai_ml_concept
+Why is normalization important in AI and ML?,ai_ml_concept
+What is the best option for laundry timing?,other_query
+How does tree model work in a chatbot or NLP project?,ai_ml_concept
+How does optimization work in a chatbot or NLP project?,ai_ml_concept
+Explain tree model for my final project dry run.,ai_ml_concept
+Can you write a message about weather tomorrow?,other_query
+Can you explain vectorization in simple words for my AI class?,ai_ml_concept
+Please give details for pizza order.,other_query
+What is ml agents and how is it used in machine learning?,ai_ml_concept
+How do I manage laundry timing today?,other_query
+Give me a short definition of naive bayes for presentation.,ai_ml_concept
+Give me a short definition of ml workflow for presentation.,ai_ml_concept
+How do I manage flight booking today?,other_query
+Please remind me about laundry timing.,other_query
+Please remind me about grocery list.,other_query
+Please give details for grocery list.,other_query
+What is the best option for flight booking?,other_query
+Can you help me with my laundry timing?,other_query
+I need help understanding classification with an example.,ai_ml_concept
+Explain singular value decomposition for my final project dry run.,ai_ml_concept
+Can you explain confusion matrix in simple words for my AI class?,ai_ml_concept
+How do I manage restaurant menu today?,other_query
+Please teach me logistic regression like a beginner student.,ai_ml_concept
+How does classify work in a chatbot or NLP project?,ai_ml_concept
+I need help understanding overfitting with an example.,ai_ml_concept
+I have a question about gym membership.,other_query
+I need help understanding svd with an example.,ai_ml_concept
+How do I manage rent payment today?,other_query
+Can you help me with my grocery list?,other_query
+I need help understanding vectorization with an example.,ai_ml_concept
+Please teach me logistic regression like a beginner student.,ai_ml_concept
+Explain precision and recall for my final project dry run.,ai_ml_concept
+Can you write a message about holiday plan?,other_query
+Please give details for football score.,other_query
+Please teach me precision like a beginner student.,ai_ml_concept
+I need help understanding naive bayes with an example.,ai_ml_concept
+Why is group similar data important in AI and ML?,ai_ml_concept
+How does tf idf work in a chatbot or NLP project?,ai_ml_concept
+Please remind me about phone bill.,other_query
+How do I manage holiday plan today?,other_query
+How do I manage bank appointment today?,other_query
+Can you explain precision and recall in simple words for my AI class?,ai_ml_concept
+Please remind me about grocery list.,other_query
+Can you write a message about movie ticket?,other_query
+Explain logistic regression for my final project dry run.,ai_ml_concept
+Please teach me precision like a beginner student.,ai_ml_concept
+Please teach me normalization like a beginner student.,ai_ml_concept
+Why is precision and recall important in AI and ML?,ai_ml_concept
+I want information about bank appointment.,other_query
+I want information about music playlist.,other_query
+Can you help me with my shopping discount?,other_query
+Can you write a message about bus schedule?,other_query
+Can you help me with my restaurant menu?,other_query
+I need help understanding logistic regression with an example.,ai_ml_concept
+Please teach me principal component analysis like a beginner student.,ai_ml_concept
+Explain overfit for my final project dry run.,ai_ml_concept
+What is decision tree and how is it used in machine learning?,ai_ml_concept
+Why is regression important in AI and ML?,ai_ml_concept
+I want information about restaurant menu.,other_query
+What is logistic regression and how is it used in machine learning?,ai_ml_concept
+Please teach me machine learning workflow like a beginner student.,ai_ml_concept
+What is information retrieval and how is it used in machine learning?,ai_ml_concept
+Please give details for grocery list.,other_query
+Please remind me about gym membership.,other_query
+I want information about bus schedule.,other_query
+Give me a short definition of ml workflow for presentation.,ai_ml_concept
+I need help understanding principal component analysis with an example.,ai_ml_concept
+What is the best option for phone bill?,other_query
+Why is information retrieval important in AI and ML?,ai_ml_concept
+Please give details for phone bill.,other_query
+How does pca work in a chatbot or NLP project?,ai_ml_concept
+Give me a short definition of optimization for presentation.,ai_ml_concept
+I have a question about birthday party.,other_query
+Give me a short definition of overfit for presentation.,ai_ml_concept
+Can you help me with my shopping discount?,other_query
+Please give details for phone bill.,other_query
+Why is naive bayes important in AI and ML?,ai_ml_concept
+Can you help me with my bus schedule?,other_query
+Explain precision for my final project dry run.,ai_ml_concept
+How do I manage weather tomorrow today?,other_query
+Why is gradient descent important in AI and ML?,ai_ml_concept
+Please remind me about weather tomorrow.,other_query
+Explain naive bayes for my final project dry run.,ai_ml_concept
+I need help understanding vectorization with an example.,ai_ml_concept
+What is precision and recall and how is it used in machine learning?,ai_ml_concept
+What is the best option for birthday party?,other_query
+I have a question about weather tomorrow.,other_query
+Explain naive bayes for my final project dry run.,ai_ml_concept
+What is the best option for rent payment?,other_query
+What is the best option for recipe ingredients?,other_query
+Can you help me with my phone bill?,other_query
+Please remind me about coffee shop.,other_query
+What is the best option for restaurant menu?,other_query
+Please give details for movie ticket.,other_query
+Why is svd important in AI and ML?,ai_ml_concept
+What is the best option for bank appointment?,other_query
+Can you explain machine learning workflow in simple words for my AI class?,ai_ml_concept
+Why is confusion matrix important in AI and ML?,ai_ml_concept
+Explain gradient descent in ann for my final project dry run.,ai_ml_concept
+I need help understanding classification with an example.,ai_ml_concept
+Please give details for bus schedule.,other_query
+Please remind me about rent payment.,other_query
+Explain logistic regression for my final project dry run.,ai_ml_concept
+I need help understanding true positive with an example.,ai_ml_concept
+Please remind me about rent payment.,other_query
+Can you explain precision and recall in simple words for my AI class?,ai_ml_concept
+Can you explain principal component analysis in simple words for my AI class?,ai_ml_concept
+Why is deep learning important in AI and ML?,ai_ml_concept
+Why is cnn important in AI and ML?,ai_ml_concept
+I have a question about movie ticket.,other_query
+Can you help me with my bus schedule?,other_query
+I need help understanding bayes classifier with an example.,ai_ml_concept
+Can you help me with my pizza order?,other_query
+Can you write a message about football score?,other_query
+Please remind me about laundry timing.,other_query
+Please remind me about coffee shop.,other_query
+Can you explain ir in simple words for my AI class?,ai_ml_concept
+Please give details for music playlist.,other_query
+What is the best option for weather tomorrow?,other_query
+What is the best option for shopping discount?,other_query
+Why is pos tagging important in AI and ML?,ai_ml_concept
+Can you write a message about laundry timing?,other_query
+How does principal component analysis work in a chatbot or NLP project?,ai_ml_concept
+Can you write a message about bus schedule?,other_query
+How do I manage bank appointment today?,other_query
+Please give details for coffee shop.,other_query
+What is true positive and how is it used in machine learning?,ai_ml_concept
+Give me a short definition of overfitting for presentation.,ai_ml_concept
+How do I manage movie ticket today?,other_query
+Why is precision and recall important in AI and ML?,ai_ml_concept
+I want information about bus schedule.,other_query
+How do I manage holiday plan today?,other_query
+Please remind me about shopping discount.,other_query
+Why is information retrieval important in AI and ML?,ai_ml_concept
+Explain pos tagging for my final project dry run.,ai_ml_concept
+Can you write a message about movie ticket?,other_query
+How does ir metrics work in a chatbot or NLP project?,ai_ml_concept
+Give me a short definition of normalization for presentation.,ai_ml_concept
+Why is true positive important in AI and ML?,ai_ml_concept
+I need help understanding precision and recall with an example.,ai_ml_concept
+I want information about pizza order.,other_query
+How does ir metrics work in a chatbot or NLP project?,ai_ml_concept
+Please give details for phone bill.,other_query
+Can you write a message about bus schedule?,other_query
+How do I manage rent payment today?,other_query
+Please teach me clustering like a beginner student.,ai_ml_concept
+What is ai agent and how is it used in machine learning?,ai_ml_concept
+I have a question about bus schedule.,other_query
+What is the best option for football score?,other_query
+Please teach me information retrieval like a beginner student.,ai_ml_concept
+How does deep learning work in a chatbot or NLP project?,ai_ml_concept
+I want information about holiday plan.,other_query
+Can you help me with my flight booking?,other_query
+Why is normalization important in AI and ML?,ai_ml_concept
+I want information about car service.,other_query
+Explain naive bayes for my final project dry run.,ai_ml_concept
+How does normalization work in a chatbot or NLP project?,ai_ml_concept
+Can you write a message about music playlist?,other_query
+Can you write a message about music playlist?,other_query
+I want information about laundry timing.,other_query
+Please remind me about weather tomorrow.,other_query
+Explain tree model for my final project dry run.,ai_ml_concept
+How does principal component analysis work in a chatbot or NLP project?,ai_ml_concept
+Please teach me vectorization like a beginner student.,ai_ml_concept
+Please teach me principal component analysis like a beginner student.,ai_ml_concept
+Please give details for weather tomorrow.,other_query
+Please remind me about laundry timing.,other_query
+Why is confusion matrix important in AI and ML?,ai_ml_concept
+I want information about recipe ingredients.,other_query
+What is precision and recall and how is it used in machine learning?,ai_ml_concept
+Give me a short definition of overfit for presentation.,ai_ml_concept
+Can you write a message about rent payment?,other_query
+I want information about movie ticket.,other_query
+I want information about flight booking.,other_query
+Can you explain svd in simple words for my AI class?,ai_ml_concept
+How does svd work in a chatbot or NLP project?,ai_ml_concept
+Can you write a message about gym membership?,other_query
+Please remind me about recipe ingredients.,other_query
+Please remind me about recipe ingredients.,other_query
+I want information about phone bill.,other_query
+Give me a short definition of naive bayes for presentation.,ai_ml_concept
+Please remind me about movie ticket.,other_query
+What is the best option for weather tomorrow?,other_query
+What is tree model and how is it used in machine learning?,ai_ml_concept
+Give me a short definition of ir for presentation.,ai_ml_concept
+Explain gradient descent in ann for my final project dry run.,ai_ml_concept
+How does binary classifier work in a chatbot or NLP project?,ai_ml_concept
+Give me a short definition of cnn for presentation.,ai_ml_concept
+I need help understanding overfitting with an example.,ai_ml_concept
+I have a question about flight booking.,other_query
+I want information about weather tomorrow.,other_query
+Can you write a message about football score?,other_query
+Can you help me with my grocery list?,other_query
+Please give details for coffee shop.,other_query
+Please remind me about coffee shop.,other_query
+What is precision and recall and how is it used in machine learning?,ai_ml_concept
+Can you write a message about bus schedule?,other_query
+Please give details for restaurant menu.,other_query
+Why is ml agents important in AI and ML?,ai_ml_concept
+I want information about weather tomorrow.,other_query
+What is the best option for weather tomorrow?,other_query
+I want information about movie ticket.,other_query
+I want information about football score.,other_query
+How does gradient descent in ann work in a chatbot or NLP project?,ai_ml_concept
+Can you help me with my weather tomorrow?,other_query
+Why is tree model important in AI and ML?,ai_ml_concept
+How does vectorization work in a chatbot or NLP project?,ai_ml_concept
+Give me a short definition of scale data for presentation.,ai_ml_concept
+Can you explain logistic regression in simple words for my AI class?,ai_ml_concept
+Explain classification for my final project dry run.,ai_ml_concept
+How do I manage movie ticket today?,other_query
+How do I manage shopping discount today?,other_query
+What is the best option for movie ticket?,other_query
+I want information about bus schedule.,other_query
+Explain overfitting for my final project dry run.,ai_ml_concept
+I want information about grocery list.,other_query
+Please give details for restaurant menu.,other_query
+Please give details for grocery list.,other_query
+Please teach me clustering like a beginner student.,ai_ml_concept
+Please give details for restaurant menu.,other_query
+Can you help me with my rent payment?,other_query
+Can you help me with my bus schedule?,other_query
+How do I manage coffee shop today?,other_query
+Can you explain ml workflow in simple words for my AI class?,ai_ml_concept
+How do I manage car service today?,other_query
+How do I manage music playlist today?,other_query
+Please teach me cnn like a beginner student.,ai_ml_concept
+I need help understanding ml workflow with an example.,ai_ml_concept
+Why is convolutional neural network important in AI and ML?,ai_ml_concept
+I need help understanding classification with an example.,ai_ml_concept
+Can you write a message about restaurant menu?,other_query
+Please teach me clustering like a beginner student.,ai_ml_concept
+I have a question about music playlist.,other_query
+I have a question about recipe ingredients.,other_query
+How do I manage restaurant menu today?,other_query
+I have a question about weather tomorrow.,other_query
+Can you help me with my rent payment?,other_query
+What is the best option for shopping discount?,other_query
+How do I manage music playlist today?,other_query
+I have a question about bank appointment.,other_query
+What is the best option for recipe ingredients?,other_query
+Can you explain logistic regression in simple words for my AI class?,ai_ml_concept
+I need help understanding precision with an example.,ai_ml_concept
+Why is ml agents important in AI and ML?,ai_ml_concept
+I need help understanding group similar data with an example.,ai_ml_concept
+How does convolutional neural network work in a chatbot or NLP project?,ai_ml_concept
+What is binary classifier and how is it used in machine learning?,ai_ml_concept
+What is the best option for rent payment?,other_query
+Please teach me convolutional neural network like a beginner student.,ai_ml_concept
+Please give details for shopping discount.,other_query
+I have a question about rent payment.,other_query
+Can you help me with my coffee shop?,other_query
+Can you explain ann gradient descent in simple words for my AI class?,ai_ml_concept
+I have a question about football score.,other_query
+Please give details for pizza order.,other_query
+Can you explain pca in simple words for my AI class?,ai_ml_concept
+What is ml workflow and how is it used in machine learning?,ai_ml_concept
+Why is ml workflow important in AI and ML?,ai_ml_concept
+Please give details for flight booking.,other_query
+Please remind me about pizza order.,other_query
+What is pos tagging and how is it used in machine learning?,ai_ml_concept
+Please teach me deep learning like a beginner student.,ai_ml_concept
+I have a question about birthday party.,other_query
+Can you explain gradient descent in ann in simple words for my AI class?,ai_ml_concept
+What is pca and how is it used in machine learning?,ai_ml_concept
+Explain pos tagging for my final project dry run.,ai_ml_concept
+Please give details for birthday party.,other_query
+Explain classification for my final project dry run.,ai_ml_concept
+Give me a short definition of pca for presentation.,ai_ml_concept
+Can you help me with my coffee shop?,other_query
+Give me a short definition of pca for presentation.,ai_ml_concept
+Explain linear regression for my final project dry run.,ai_ml_concept
+Please give details for bank appointment.,other_query
+I need help understanding ann gradient descent with an example.,ai_ml_concept
+Can you explain pos tagging in simple words for my AI class?,ai_ml_concept
+I want information about recipe ingredients.,other_query
+Can you explain part of speech in simple words for my AI class?,ai_ml_concept
+How do I manage birthday party today?,other_query
+Give me a short definition of ann gradient descent for presentation.,ai_ml_concept
+Why is ml agents important in AI and ML?,ai_ml_concept
+Can you help me with my coffee shop?,other_query
+Can you help me with my recipe ingredients?,other_query
+I want information about bank appointment.,other_query
+Give me a short definition of ir metrics for presentation.,ai_ml_concept
+Can you write a message about flight booking?,other_query
+Why is scale data important in AI and ML?,ai_ml_concept
+Give me a short definition of ml agents for presentation.,ai_ml_concept
+I have a question about recipe ingredients.,other_query
+Explain classification for my final project dry run.,ai_ml_concept
+Can you write a message about phone bill?,other_query
+How do I manage gym membership today?,other_query
+Can you explain ir in simple words for my AI class?,ai_ml_concept
+Can you help me with my car service?,other_query
+Give me a short definition of information retrieval for presentation.,ai_ml_concept
+What is confusion matrix and how is it used in machine learning?,ai_ml_concept
+I want information about weather tomorrow.,other_query
+Explain pca for my final project dry run.,ai_ml_concept
+Can you help me with my coffee shop?,other_query
+Give me a short definition of gradient descent for presentation.,ai_ml_concept
+I need help understanding true positive with an example.,ai_ml_concept
+Can you write a message about restaurant menu?,other_query
+Give me a short definition of bayes classifier for presentation.,ai_ml_concept
+How does tree model work in a chatbot or NLP project?,ai_ml_concept
+Can you help me with my music playlist?,other_query
+How does linear regression work in a chatbot or NLP project?,ai_ml_concept
+Please teach me true positive like a beginner student.,ai_ml_concept
+Can you explain precision at k in simple words for my AI class?,ai_ml_concept
+How does convolutional neural network work in a chatbot or NLP project?,ai_ml_concept
+I have a question about birthday party.,other_query
+Please remind me about flight booking.,other_query
+Give me a short definition of gradient descent for presentation.,ai_ml_concept
+Give me a short definition of decision tree for presentation.,ai_ml_concept
+I have a question about music playlist.,other_query
+What is regression and how is it used in machine learning?,ai_ml_concept
+How do I manage gym membership today?,other_query
+I want information about restaurant menu.,other_query
+I need help understanding scale data with an example.,ai_ml_concept
+Can you help me with my recipe ingredients?,other_query
+I need help understanding confusion matrix with an example.,ai_ml_concept
+Can you explain vectorization in simple words for my AI class?,ai_ml_concept
+Give me a short definition of cnn for presentation.,ai_ml_concept
+Can you help me with my weather tomorrow?,other_query
+How does singular value decomposition work in a chatbot or NLP project?,ai_ml_concept
+Please give details for gym membership.,other_query
+I have a question about grocery list.,other_query
+How do I manage laundry timing today?,other_query
+Please give details for bank appointment.,other_query
+Give me a short definition of bayes classifier for presentation.,ai_ml_concept
+Why is vectorization important in AI and ML?,ai_ml_concept
+Why is scale data important in AI and ML?,ai_ml_concept
+Please give details for flight booking.,other_query
+Give me a short definition of singular value decomposition for presentation.,ai_ml_concept
+Please give details for flight booking.,other_query
+Why is machine learning workflow important in AI and ML?,ai_ml_concept
+What is precision at k and how is it used in machine learning?,ai_ml_concept
+Can you help me with my rent payment?,other_query
+Can you explain linear regression in simple words for my AI class?,ai_ml_concept
+Can you write a message about restaurant menu?,other_query
+I need help understanding pos tagging with an example.,ai_ml_concept
+How do I manage phone bill today?,other_query
+Give me a short definition of precision at k for presentation.,ai_ml_concept
+Please remind me about weather tomorrow.,other_query
+What is tf idf and how is it used in machine learning?,ai_ml_concept
+Give me a short definition of tf idf for presentation.,ai_ml_concept
+Please remind me about grocery list.,other_query
+Please teach me clustering like a beginner student.,ai_ml_concept
+Can you explain precision at k in simple words for my AI class?,ai_ml_concept
+Give me a short definition of vectorization for presentation.,ai_ml_concept
+I have a question about flight booking.,other_query
+I have a question about football score.,other_query
+Explain ml agents for my final project dry run.,ai_ml_concept
+Please remind me about restaurant menu.,other_query
+Please give details for restaurant menu.,other_query
+Can you help me with my holiday plan?,other_query
+Can you help me with my bus schedule?,other_query
+How does gradient descent in ann work in a chatbot or NLP project?,ai_ml_concept
+Please teach me ann gradient descent like a beginner student.,ai_ml_concept
+Give me a short definition of precision and recall for presentation.,ai_ml_concept
+Can you help me with my laundry timing?,other_query
+Please remind me about flight booking.,other_query
+Can you write a message about phone bill?,other_query
+Give me a short definition of naive bayes for presentation.,ai_ml_concept
+Please give details for gym membership.,other_query
+What is the best option for movie ticket?,other_query
+Why is regression important in AI and ML?,ai_ml_concept
+Please teach me gradient descent in ann like a beginner student.,ai_ml_concept
+How does ml workflow work in a chatbot or NLP project?,ai_ml_concept
+I want information about rent payment.,other_query
+What is the best option for pizza order?,other_query
+Can you help me with my football score?,other_query
+Can you write a message about bank appointment?,other_query
+I have a question about recipe ingredients.,other_query
+How do I manage coffee shop today?,other_query
+What is the best option for recipe ingredients?,other_query
+Can you help me with my grocery list?,other_query
+I have a question about rent payment.,other_query
+What is the best option for bank appointment?,other_query
+I want information about gym membership.,other_query
+Please give details for phone bill.,other_query
+Can you help me with my music playlist?,other_query
+How does logistic regression work in a chatbot or NLP project?,ai_ml_concept
+I have a question about weather tomorrow.,other_query
+Please give details for recipe ingredients.,other_query
+I need help understanding ml workflow with an example.,ai_ml_concept
+Can you help me with my weather tomorrow?,other_query
+What is the best option for rent payment?,other_query
+How does precision and recall work in a chatbot or NLP project?,ai_ml_concept
+What is gradient descent and how is it used in machine learning?,ai_ml_concept
+Can you explain logistic regression in simple words for my AI class?,ai_ml_concept
+Can you help me with my birthday party?,other_query
+I want information about birthday party.,other_query
+Please give details for gym membership.,other_query
+Please give details for phone bill.,other_query
+I have a question about football score.,other_query
+Please remind me about laundry timing.,other_query
+Please give details for grocery list.,other_query
+Can you help me with my coffee shop?,other_query
+Please teach me ml workflow like a beginner student.,ai_ml_concept
+Please teach me precision like a beginner student.,ai_ml_concept
+Give me a short definition of gradient descent in ann for presentation.,ai_ml_concept
+How do I manage movie ticket today?,other_query
+What is the best option for coffee shop?,other_query
+I need help understanding precision and recall with an example.,ai_ml_concept
+How do I manage weather tomorrow today?,other_query
+I need help understanding pos tagging with an example.,ai_ml_concept
+Please teach me decision tree like a beginner student.,ai_ml_concept
+Can you write a message about laundry timing?,other_query
+Explain group similar data for my final project dry run.,ai_ml_concept
+Explain normalization for my final project dry run.,ai_ml_concept
+Please give details for weather tomorrow.,other_query
+Explain logistic regression for my final project dry run.,ai_ml_concept
+Explain binary classifier for my final project dry run.,ai_ml_concept
+What is ir and how is it used in machine learning?,ai_ml_concept
+How do I manage weather tomorrow today?,other_query
+Explain normalization for my final project dry run.,ai_ml_concept
+Why is gradient descent important in AI and ML?,ai_ml_concept
+How do I manage music playlist today?,other_query
+I want information about coffee shop.,other_query
+I need help understanding svd with an example.,ai_ml_concept
+What is cnn and how is it used in machine learning?,ai_ml_concept
+Explain ml agents for my final project dry run.,ai_ml_concept
+Explain tree model for my final project dry run.,ai_ml_concept
+How does linear regression work in a chatbot or NLP project?,ai_ml_concept
+Explain precision at k for my final project dry run.,ai_ml_concept
+Please remind me about phone bill.,other_query
+Please remind me about holiday plan.,other_query
+How does ai agent work in a chatbot or NLP project?,ai_ml_concept
+Explain overfitting for my final project dry run.,ai_ml_concept
+I need help understanding naive bayes with an example.,ai_ml_concept
+What is normalization and how is it used in machine learning?,ai_ml_concept
+What is confusion matrix and how is it used in machine learning?,ai_ml_concept
+Explain precision at k for my final project dry run.,ai_ml_concept
+Can you write a message about laundry timing?,other_query
+Can you help me with my car service?,other_query
+Can you help me with my restaurant menu?,other_query
+What is the best option for music playlist?,other_query
+What is ann gradient descent and how is it used in machine learning?,ai_ml_concept
+I need help understanding overfitting with an example.,ai_ml_concept
+Please teach me tf idf like a beginner student.,ai_ml_concept
+What is svd and how is it used in machine learning?,ai_ml_concept
+Please teach me normalization like a beginner student.,ai_ml_concept
+How does pos tagging work in a chatbot or NLP project?,ai_ml_concept
+Why is classify important in AI and ML?,ai_ml_concept
+What is the best option for recipe ingredients?,other_query
+What is linear regression and how is it used in machine learning?,ai_ml_concept
+How does deep learning work in a chatbot or NLP project?,ai_ml_concept
+Please remind me about coffee shop.,other_query
+What is the best option for recipe ingredients?,other_query
+Give me a short definition of decision tree for presentation.,ai_ml_concept
+I need help understanding ml workflow with an example.,ai_ml_concept
+Give me a short definition of decision tree for presentation.,ai_ml_concept
+Why is singular value decomposition important in AI and ML?,ai_ml_concept
+Give me a short definition of pca for presentation.,ai_ml_concept
+I have a question about coffee shop.,other_query
+How do I manage shopping discount today?,other_query
+How do I manage phone bill today?,other_query
+Can you help me with my laundry timing?,other_query
+Can you help me with my gym membership?,other_query
+Please remind me about movie ticket.,other_query
+What is the best option for shopping discount?,other_query
+Can you help me with my football score?,other_query
+I have a question about pizza order.,other_query
+I want information about gym membership.,other_query
+Can you explain logistic regression in simple words for my AI class?,ai_ml_concept
+Please give details for holiday plan.,other_query
+How does neural network work in a chatbot or NLP project?,ai_ml_concept
+Explain singular value decomposition for my final project dry run.,ai_ml_concept
+Explain clustering for my final project dry run.,ai_ml_concept
+Can you write a message about phone bill?,other_query
+Can you explain vectorization in simple words for my AI class?,ai_ml_concept
+What is the best option for grocery list?,other_query
+Can you help me with my rent payment?,other_query
+How do I manage pizza order today?,other_query
+What is the best option for movie ticket?,other_query
+Can you help me with my shopping discount?,other_query
+I want information about car service.,other_query
+Can you write a message about flight booking?,other_query
+Please teach me information retrieval like a beginner student.,ai_ml_concept
+Can you help me with my grocery list?,other_query
+Why is overfit important in AI and ML?,ai_ml_concept
+I have a question about rent payment.,other_query
+What is ir metrics and how is it used in machine learning?,ai_ml_concept
+Why is information retrieval important in AI and ML?,ai_ml_concept
+Can you write a message about coffee shop?,other_query
+Can you write a message about movie ticket?,other_query
+How does svd work in a chatbot or NLP project?,ai_ml_concept
+I need help understanding information retrieval with an example.,ai_ml_concept
+I have a question about flight booking.,other_query
+What is overfit and how is it used in machine learning?,ai_ml_concept
+I have a question about grocery list.,other_query
+I have a question about football score.,other_query
+I have a question about holiday plan.,other_query
+Why is scale data important in AI and ML?,ai_ml_concept
+What is classification and how is it used in machine learning?,ai_ml_concept
+How do I manage movie ticket today?,other_query
+I have a question about coffee shop.,other_query
+What is machine learning workflow and how is it used in machine learning?,ai_ml_concept
+Can you help me with my gym membership?,other_query
+How do I manage recipe ingredients today?,other_query
+I want information about gym membership.,other_query
+How does svd work in a chatbot or NLP project?,ai_ml_concept
+What is the best option for flight booking?,other_query
+Can you explain cnn in simple words for my AI class?,ai_ml_concept
+I want information about restaurant menu.,other_query
+Please remind me about grocery list.,other_query
+What is the best option for shopping discount?,other_query
+Can you explain tf idf in simple words for my AI class?,ai_ml_concept
+What is true positive and how is it used in machine learning?,ai_ml_concept
+How do I manage car service today?,other_query
+Can you explain ir metrics in simple words for my AI class?,ai_ml_concept
+I have a question about weather tomorrow.,other_query
+Give me a short definition of naive bayes for presentation.,ai_ml_concept
+Give me a short definition of overfitting for presentation.,ai_ml_concept
+Can you help me with my restaurant menu?,other_query
+Why is pos tagging important in AI and ML?,ai_ml_concept
+Explain precision at k for my final project dry run.,ai_ml_concept
+Can you write a message about football score?,other_query
+Give me a short definition of binary classifier for presentation.,ai_ml_concept
+Give me a short definition of logistic regression for presentation.,ai_ml_concept
+Please give details for laundry timing.,other_query
+How do I manage restaurant menu today?,other_query
+How does logistic regression work in a chatbot or NLP project?,ai_ml_concept
+Please give details for bus schedule.,other_query
+Please teach me pca like a beginner student.,ai_ml_concept
+Explain confusion matrix for my final project dry run.,ai_ml_concept
+What is the best option for gym membership?,other_query
+I want information about car service.,other_query
+Why is logistic regression important in AI and ML?,ai_ml_concept
+I need help understanding convolutional neural network with an example.,ai_ml_concept
+I want information about flight booking.,other_query
+I need help understanding svd with an example.,ai_ml_concept
+I need help understanding gradient descent in ann with an example.,ai_ml_concept
+Please remind me about movie ticket.,other_query
+What is overfit and how is it used in machine learning?,ai_ml_concept
+Can you explain confusion matrix in simple words for my AI class?,ai_ml_concept
+Explain logistic regression for my final project dry run.,ai_ml_concept
+I have a question about phone bill.,other_query
+Please teach me information retrieval like a beginner student.,ai_ml_concept
+Can you write a message about shopping discount?,other_query
+Can you help me with my grocery list?,other_query
+I want information about holiday plan.,other_query
+Please teach me convolutional neural network like a beginner student.,ai_ml_concept
+What is neural network and how is it used in machine learning?,ai_ml_concept
+Can you write a message about laundry timing?,other_query
+How do I manage laundry timing today?,other_query
+I want information about flight booking.,other_query
+Give me a short definition of overfit for presentation.,ai_ml_concept
+I want information about laundry timing.,other_query
+Can you explain regression in simple words for my AI class?,ai_ml_concept
+Why is gradient descent important in AI and ML?,ai_ml_concept
+How do I manage bus schedule today?,other_query
+Can you explain part of speech in simple words for my AI class?,ai_ml_concept
+What is svd and how is it used in machine learning?,ai_ml_concept
+How does neural network work in a chatbot or NLP project?,ai_ml_concept
+Why is ml workflow important in AI and ML?,ai_ml_concept
+What is the best option for car service?,other_query
+I want information about phone bill.,other_query
+How does pca work in a chatbot or NLP project?,ai_ml_concept
+I need help understanding neural network with an example.,ai_ml_concept
+Can you help me with my weather tomorrow?,other_query
+I need help understanding cnn with an example.,ai_ml_concept
+Can you help me with my laundry timing?,other_query
+I want information about laundry timing.,other_query
+I need help understanding pos tagging with an example.,ai_ml_concept
+I want information about laundry timing.,other_query
+What is regression and how is it used in machine learning?,ai_ml_concept
+Please remind me about bus schedule.,other_query
+What is the best option for holiday plan?,other_query
+Can you explain classify in simple words for my AI class?,ai_ml_concept
+Can you write a message about gym membership?,other_query
+How does deep learning work in a chatbot or NLP project?,ai_ml_concept
+Please remind me about grocery list.,other_query
+How do I manage weather tomorrow today?,other_query
+Can you explain confusion matrix in simple words for my AI class?,ai_ml_concept
+Please give details for laundry timing.,other_query
+Can you help me with my movie ticket?,other_query
+What is ir metrics and how is it used in machine learning?,ai_ml_concept
+What is ir and how is it used in machine learning?,ai_ml_concept
+I have a question about bank appointment.,other_query
+I need help understanding confusion matrix with an example.,ai_ml_concept
+Please teach me precision and recall like a beginner student.,ai_ml_concept
+Please remind me about birthday party.,other_query
+Can you write a message about holiday plan?,other_query
+How does gradient descent in ann work in a chatbot or NLP project?,ai_ml_concept
+Can you explain group similar data in simple words for my AI class?,ai_ml_concept
+Can you help me with my holiday plan?,other_query
+What is gradient descent in ann and how is it used in machine learning?,ai_ml_concept
+How do I manage bus schedule today?,other_query
+I want information about music playlist.,other_query
+Can you help me with my movie ticket?,other_query
+I need help understanding clustering with an example.,ai_ml_concept
+Can you write a message about restaurant menu?,other_query
+Why is confusion matrix important in AI and ML?,ai_ml_concept
+I want information about holiday plan.,other_query
+I have a question about coffee shop.,other_query
+Explain confusion matrix for my final project dry run.,ai_ml_concept
+Please teach me overfitting like a beginner student.,ai_ml_concept
+I have a question about football score.,other_query
+Please remind me about gym membership.,other_query
+How do I manage pizza order today?,other_query
+Explain ir for my final project dry run.,ai_ml_concept
+What is the best option for laundry timing?,other_query
+Can you write a message about coffee shop?,other_query
+Please remind me about weather tomorrow.,other_query
+How do I manage birthday party today?,other_query
+Can you help me with my bank appointment?,other_query
+I want information about flight booking.,other_query
+What is gradient descent and how is it used in machine learning?,ai_ml_concept
+Please teach me principal component analysis like a beginner student.,ai_ml_concept
+Why is neural network important in AI and ML?,ai_ml_concept
+I have a question about flight booking.,other_query
+I need help understanding ml workflow with an example.,ai_ml_concept
+Can you explain precision and recall in simple words for my AI class?,ai_ml_concept
+How does overfitting work in a chatbot or NLP project?,ai_ml_concept
+How do I manage flight booking today?,other_query
+Explain precision at k for my final project dry run.,ai_ml_concept
+How does decision tree work in a chatbot or NLP project?,ai_ml_concept
+Please teach me ml workflow like a beginner student.,ai_ml_concept
+Please give details for flight booking.,other_query
+Can you explain pca in simple words for my AI class?,ai_ml_concept
+What is the best option for restaurant menu?,other_query
+Can you write a message about gym membership?,other_query
+I have a question about bank appointment.,other_query
+How do I manage coffee shop today?,other_query
+Explain ir metrics for my final project dry run.,ai_ml_concept
+Explain part of speech for my final project dry run.,ai_ml_concept
+Can you help me with my shopping discount?,other_query
+Can you explain neural network in simple words for my AI class?,ai_ml_concept
+Give me a short definition of information retrieval for presentation.,ai_ml_concept
+Please give details for birthday party.,other_query
+Explain decision tree for my final project dry run.,ai_ml_concept
+Can you explain classification in simple words for my AI class?,ai_ml_concept
+What is gradient descent and how is it used in machine learning?,ai_ml_concept
+I have a question about birthday party.,other_query
+Can you explain decision tree in simple words for my AI class?,ai_ml_concept
+How do I manage laundry timing today?,other_query
+Please teach me optimization like a beginner student.,ai_ml_concept
+Can you write a message about football score?,other_query
+How do I manage coffee shop today?,other_query
+Give me a short definition of gradient descent in ann for presentation.,ai_ml_concept
+Why is classify important in AI and ML?,ai_ml_concept
+Give me a short definition of normalization for presentation.,ai_ml_concept
+What is the best option for holiday plan?,other_query
+What is part of speech and how is it used in machine learning?,ai_ml_concept
+Can you write a message about restaurant menu?,other_query
+Please give details for grocery list.,other_query
+I need help understanding pca with an example.,ai_ml_concept
+Can you write a message about car service?,other_query
+What is the best option for phone bill?,other_query
+Can you write a message about pizza order?,other_query
+Please give details for pizza order.,other_query
+Can you help me with my birthday party?,other_query
+Can you write a message about grocery list?,other_query
+How do I manage laundry timing today?,other_query
+I want information about grocery list.,other_query
+Please give details for restaurant menu.,other_query
+Please teach me precision and recall like a beginner student.,ai_ml_concept
+I have a question about flight booking.,other_query
+Please teach me pca like a beginner student.,ai_ml_concept
+What is the best option for football score?,other_query
+How do I manage flight booking today?,other_query
+Why is neural network important in AI and ML?,ai_ml_concept
+Please remind me about gym membership.,other_query
+Can you write a message about grocery list?,other_query
+Please remind me about movie ticket.,other_query
+I need help understanding svd with an example.,ai_ml_concept
+Give me a short definition of ir metrics for presentation.,ai_ml_concept
+Can you help me with my rent payment?,other_query
+How do I manage gym membership today?,other_query
+I want information about flight booking.,other_query
+I want information about restaurant menu.,other_query
+Please remind me about weather tomorrow.,other_query
+How do I manage holiday plan today?,other_query
+Explain ir metrics for my final project dry run.,ai_ml_concept
+How does overfitting work in a chatbot or NLP project?,ai_ml_concept
+Why is cnn important in AI and ML?,ai_ml_concept
+Can you help me with my rent payment?,other_query
+I have a question about laundry timing.,other_query
+Why is precision and recall important in AI and ML?,ai_ml_concept
+I have a question about laundry timing.,other_query
+How does vectorization work in a chatbot or NLP project?,ai_ml_concept
+Please remind me about grocery list.,other_query
+How do I manage rent payment today?,other_query
+Explain precision for my final project dry run.,ai_ml_concept
+How does information retrieval work in a chatbot or NLP project?,ai_ml_concept
+Can you help me with my coffee shop?,other_query
+Can you write a message about pizza order?,other_query
+What is the best option for rent payment?,other_query
+Please give details for coffee shop.,other_query
+Can you explain logistic regression in simple words for my AI class?,ai_ml_concept
+How does ann gradient descent work in a chatbot or NLP project?,ai_ml_concept
+Why is pos tagging important in AI and ML?,ai_ml_concept
+Please remind me about flight booking.,other_query
+What is the best option for bus schedule?,other_query
+What is information retrieval and how is it used in machine learning?,ai_ml_concept
+What is the best option for football score?,other_query
+How does precision and recall work in a chatbot or NLP project?,ai_ml_concept
+Can you explain pca in simple words for my AI class?,ai_ml_concept
+Please teach me gradient descent like a beginner student.,ai_ml_concept
+I have a question about bank appointment.,other_query
+Please teach me classification like a beginner student.,ai_ml_concept
+I want information about music playlist.,other_query
+What is the best option for gym membership?,other_query
+Please give details for shopping discount.,other_query
+How does machine learning workflow work in a chatbot or NLP project?,ai_ml_concept
+Can you help me with my bank appointment?,other_query
+Can you write a message about shopping discount?,other_query
+Why is tf idf important in AI and ML?,ai_ml_concept
+Give me a short definition of binary classifier for presentation.,ai_ml_concept
+What is information retrieval and how is it used in machine learning?,ai_ml_concept
+Please teach me convolutional neural network like a beginner student.,ai_ml_concept
+Can you explain svd in simple words for my AI class?,ai_ml_concept
+Please teach me overfit like a beginner student.,ai_ml_concept
+Please remind me about phone bill.,other_query
+Why is normalization important in AI and ML?,ai_ml_concept
+Please remind me about shopping discount.,other_query
+Explain gradient descent in ann for my final project dry run.,ai_ml_concept
+I need help understanding ml workflow with an example.,ai_ml_concept
+Give me a short definition of regression for presentation.,ai_ml_concept
+Please give details for weather tomorrow.,other_query
+I want information about bank appointment.,other_query
+What is the best option for shopping discount?,other_query
+Can you help me with my movie ticket?,other_query
+I need help understanding svd with an example.,ai_ml_concept
+Explain ml agents for my final project dry run.,ai_ml_concept
+Can you write a message about bank appointment?,other_query
+Please teach me pca like a beginner student.,ai_ml_concept
+Can you explain svd in simple words for my AI class?,ai_ml_concept
+What is decision tree and how is it used in machine learning?,ai_ml_concept
+Can you write a message about bus schedule?,other_query
+Can you explain decision tree in simple words for my AI class?,ai_ml_concept
+Can you explain tree model in simple words for my AI class?,ai_ml_concept
+Please give details for restaurant menu.,other_query
+Please remind me about shopping discount.,other_query
+Give me a short definition of precision for presentation.,ai_ml_concept
+How do I manage coffee shop today?,other_query
+Please give details for pizza order.,other_query
+Why is vectorization important in AI and ML?,ai_ml_concept
+What is information retrieval and how is it used in machine learning?,ai_ml_concept
+I have a question about coffee shop.,other_query
+I need help understanding ml workflow with an example.,ai_ml_concept
+Can you write a message about shopping discount?,other_query
+How does machine learning workflow work in a chatbot or NLP project?,ai_ml_concept
+What is ml workflow and how is it used in machine learning?,ai_ml_concept
+Please give details for restaurant menu.,other_query
+Can you help me with my pizza order?,other_query
+Why is normalization important in AI and ML?,ai_ml_concept
+What is the best option for car service?,other_query
+Please give details for rent payment.,other_query
+Please give details for coffee shop.,other_query
+Can you help me with my phone bill?,other_query
+Please teach me regression like a beginner student.,ai_ml_concept
+What is the best option for gym membership?,other_query
+Can you explain precision and recall in simple words for my AI class?,ai_ml_concept
+I have a question about rent payment.,other_query
+Can you help me with my flight booking?,other_query
+I want information about restaurant menu.,other_query
+How does gradient descent work in a chatbot or NLP project?,ai_ml_concept
+How does pca work in a chatbot or NLP project?,ai_ml_concept
+Why is information retrieval important in AI and ML?,ai_ml_concept
+I have a question about recipe ingredients.,other_query
+What is overfitting and how is it used in machine learning?,ai_ml_concept
+How does singular value decomposition work in a chatbot or NLP project?,ai_ml_concept
+How does decision tree work in a chatbot or NLP project?,ai_ml_concept
+Please remind me about recipe ingredients.,other_query
+How do I manage pizza order today?,other_query
+Why is convolutional neural network important in AI and ML?,ai_ml_concept
+What is the best option for movie ticket?,other_query
+Please give details for car service.,other_query
+Please give details for coffee shop.,other_query
+I have a question about rent payment.,other_query
+I have a question about football score.,other_query
+Please remind me about football score.,other_query
+How does naive bayes work in a chatbot or NLP project?,ai_ml_concept
+I need help understanding pca with an example.,ai_ml_concept
+Why is overfitting important in AI and ML?,ai_ml_concept
+Can you help me with my holiday plan?,other_query
+Give me a short definition of cnn for presentation.,ai_ml_concept
+Can you help me with my laundry timing?,other_query
+Give me a short definition of part of speech for presentation.,ai_ml_concept
+How do I manage holiday plan today?,other_query
+Please teach me ml workflow like a beginner student.,ai_ml_concept
+Please teach me tree model like a beginner student.,ai_ml_concept
+Please teach me decision tree like a beginner student.,ai_ml_concept
+Can you help me with my coffee shop?,other_query
+Please teach me part of speech like a beginner student.,ai_ml_concept
+I have a question about movie ticket.,other_query
+Please remind me about birthday party.,other_query
+Give me a short definition of information retrieval for presentation.,ai_ml_concept
+Please give details for recipe ingredients.,other_query
+Please remind me about flight booking.,other_query
+Explain ann gradient descent for my final project dry run.,ai_ml_concept
+Why is decision tree important in AI and ML?,ai_ml_concept
+Explain overfit for my final project dry run.,ai_ml_concept
+Please remind me about car service.,other_query
+Please give details for bus schedule.,other_query
+How do I manage grocery list today?,other_query
+What is principal component analysis and how is it used in machine learning?,ai_ml_concept
+Can you explain overfit in simple words for my AI class?,ai_ml_concept
+Explain naive bayes for my final project dry run.,ai_ml_concept
+Why is cnn important in AI and ML?,ai_ml_concept
+I need help understanding singular value decomposition with an example.,ai_ml_concept
+Please remind me about pizza order.,other_query
+Give me a short definition of gradient descent for presentation.,ai_ml_concept
+How does ml workflow work in a chatbot or NLP project?,ai_ml_concept
+I want information about grocery list.,other_query
+Why is gradient descent in ann important in AI and ML?,ai_ml_concept
+Can you write a message about phone bill?,other_query
+I need help understanding gradient descent in ann with an example.,ai_ml_concept
+Explain information retrieval for my final project dry run.,ai_ml_concept
+Can you explain optimization in simple words for my AI class?,ai_ml_concept
+Please remind me about gym membership.,other_query
+I want information about holiday plan.,other_query
+I have a question about shopping discount.,other_query
+Please teach me ai agent like a beginner student.,ai_ml_concept
+Can you write a message about rent payment?,other_query
+Please remind me about bank appointment.,other_query
+Can you explain naive bayes in simple words for my AI class?,ai_ml_concept
+What is the best option for music playlist?,other_query
+I want information about bank appointment.,other_query
+Why is naive bayes important in AI and ML?,ai_ml_concept
+Can you write a message about recipe ingredients?,other_query
+Can you write a message about gym membership?,other_query
+Give me a short definition of logistic regression for presentation.,ai_ml_concept
+I need help understanding part of speech with an example.,ai_ml_concept
+Please remind me about rent payment.,other_query
+How does pca work in a chatbot or NLP project?,ai_ml_concept
+How do I manage music playlist today?,other_query
+Can you write a message about bus schedule?,other_query
+I have a question about birthday party.,other_query
+What is gradient descent in ann and how is it used in machine learning?,ai_ml_concept
+Can you write a message about shopping discount?,other_query
+I need help understanding machine learning workflow with an example.,ai_ml_concept
+What is regression and how is it used in machine learning?,ai_ml_concept
+I want information about restaurant menu.,other_query
+I need help understanding bayes classifier with an example.,ai_ml_concept
+Explain classification for my final project dry run.,ai_ml_concept
+Please give details for football score.,other_query
+Why is tf idf important in AI and ML?,ai_ml_concept
+I want information about car service.,other_query
+Please give details for football score.,other_query
+Please teach me pos tagging like a beginner student.,ai_ml_concept
+Give me a short definition of decision tree for presentation.,ai_ml_concept
+Give me a short definition of convolutional neural network for presentation.,ai_ml_concept
+How do I manage pizza order today?,other_query
+Can you explain true positive in simple words for my AI class?,ai_ml_concept
+How does pca work in a chatbot or NLP project?,ai_ml_concept
+Please remind me about birthday party.,other_query
+I want information about weather tomorrow.,other_query
+Can you explain ml workflow in simple words for my AI class?,ai_ml_concept
+I want information about holiday plan.,other_query
+Please give details for pizza order.,other_query
+How does vectorization work in a chatbot or NLP project?,ai_ml_concept
+Give me a short definition of tree model for presentation.,ai_ml_concept
+I have a question about car service.,other_query
+Please remind me about coffee shop.,other_query
+Can you write a message about music playlist?,other_query
+I have a question about gym membership.,other_query
+Give me a short definition of tf idf for presentation.,ai_ml_concept
+Please remind me about birthday party.,other_query
+What is the best option for recipe ingredients?,other_query
+Why is clustering important in AI and ML?,ai_ml_concept
+Why is cnn important in AI and ML?,ai_ml_concept
+Please teach me regression like a beginner student.,ai_ml_concept
+What is the best option for holiday plan?,other_query
+Explain convolutional neural network for my final project dry run.,ai_ml_concept
+What is logistic regression and how is it used in machine learning?,ai_ml_concept
+How do I manage phone bill today?,other_query
+How does confusion matrix work in a chatbot or NLP project?,ai_ml_concept
+I have a question about rent payment.,other_query
+Why is ir metrics important in AI and ML?,ai_ml_concept
+I have a question about football score.,other_query
+Please teach me logistic regression like a beginner student.,ai_ml_concept
+Can you help me with my bank appointment?,other_query
+Can you explain regression in simple words for my AI class?,ai_ml_concept
+I need help understanding gradient descent with an example.,ai_ml_concept
+I need help understanding ann gradient descent with an example.,ai_ml_concept
+Why is principal component analysis important in AI and ML?,ai_ml_concept
+Explain gradient descent in ann for my final project dry run.,ai_ml_concept
+I need help understanding regression with an example.,ai_ml_concept
+Please teach me group similar data like a beginner student.,ai_ml_concept
+Please give details for weather tomorrow.,other_query
+Why is singular value decomposition important in AI and ML?,ai_ml_concept
+Please remind me about bank appointment.,other_query
+Please remind me about car service.,other_query
+I need help understanding vectorization with an example.,ai_ml_concept
+Can you help me with my football score?,other_query
+Can you help me with my laundry timing?,other_query
+Please teach me decision tree like a beginner student.,ai_ml_concept
+How do I manage car service today?,other_query
+Can you explain confusion matrix in simple words for my AI class?,ai_ml_concept
+Can you explain pca in simple words for my AI class?,ai_ml_concept
+What is the best option for laundry timing?,other_query
+I need help understanding logistic regression with an example.,ai_ml_concept
+What is ml workflow and how is it used in machine learning?,ai_ml_concept
+Can you write a message about pizza order?,other_query
+Why is vectorization important in AI and ML?,ai_ml_concept
+Please give details for birthday party.,other_query
+How does ir metrics work in a chatbot or NLP project?,ai_ml_concept
+Why is clustering important in AI and ML?,ai_ml_concept
+Can you explain singular value decomposition in simple words for my AI class?,ai_ml_concept
+I need help understanding classification with an example.,ai_ml_concept
+Please teach me singular value decomposition like a beginner student.,ai_ml_concept
+Can you explain tree model in simple words for my AI class?,ai_ml_concept
+Why is pos tagging important in AI and ML?,ai_ml_concept
+I have a question about coffee shop.,other_query
+What is the best option for laundry timing?,other_query
+How do I manage bank appointment today?,other_query
+Can you explain gradient descent in ann in simple words for my AI class?,ai_ml_concept
+I want information about holiday plan.,other_query
+Why is overfitting important in AI and ML?,ai_ml_concept
+Explain clustering for my final project dry run.,ai_ml_concept
+Give me a short definition of gradient descent in ann for presentation.,ai_ml_concept
+How do I manage holiday plan today?,other_query
+Give me a short definition of svd for presentation.,ai_ml_concept
+Why is binary classifier important in AI and ML?,ai_ml_concept
+What is clustering and how is it used in machine learning?,ai_ml_concept
+Please remind me about holiday plan.,other_query
+Can you write a message about weather tomorrow?,other_query
+Why is overfit important in AI and ML?,ai_ml_concept
+Please give details for restaurant menu.,other_query
+Why is true positive important in AI and ML?,ai_ml_concept
+Can you explain overfit in simple words for my AI class?,ai_ml_concept
+Can you help me with my bank appointment?,other_query
+What is the best option for birthday party?,other_query
+I need help understanding cnn with an example.,ai_ml_concept
+Give me a short definition of cnn for presentation.,ai_ml_concept
+Please teach me vectorization like a beginner student.,ai_ml_concept
+I need help understanding precision at k with an example.,ai_ml_concept
+What is ml workflow and how is it used in machine learning?,ai_ml_concept
+Why is machine learning workflow important in AI and ML?,ai_ml_concept
+Please give details for holiday plan.,other_query
+Please give details for shopping discount.,other_query
+Please teach me clustering like a beginner student.,ai_ml_concept
+Can you help me with my phone bill?,other_query
+Why is regression important in AI and ML?,ai_ml_concept
+Please remind me about bus schedule.,other_query
+Why is principal component analysis important in AI and ML?,ai_ml_concept
+Give me a short definition of tf idf for presentation.,ai_ml_concept
+Why is pos tagging important in AI and ML?,ai_ml_concept
+Please teach me gradient descent like a beginner student.,ai_ml_concept
+Please give details for birthday party.,other_query
+Explain ml agents for my final project dry run.,ai_ml_concept
+How does gradient descent in ann work in a chatbot or NLP project?,ai_ml_concept
+How do I manage laundry timing today?,other_query
+Please teach me decision tree like a beginner student.,ai_ml_concept
+Can you write a message about coffee shop?,other_query
+Why is precision important in AI and ML?,ai_ml_concept
+Please teach me neural network like a beginner student.,ai_ml_concept
+Can you help me with my phone bill?,other_query
+I have a question about football score.,other_query
+How does logistic regression work in a chatbot or NLP project?,ai_ml_concept
+What is the best option for music playlist?,other_query
+I need help understanding information retrieval with an example.,ai_ml_concept
+Please teach me tf idf like a beginner student.,ai_ml_concept
+Please remind me about bank appointment.,other_query
+I want information about birthday party.,other_query
+What is tree model and how is it used in machine learning?,ai_ml_concept
+Please give details for phone bill.,other_query
+Can you explain precision in simple words for my AI class?,ai_ml_concept
+Why is part of speech important in AI and ML?,ai_ml_concept
+Give me a short definition of precision and recall for presentation.,ai_ml_concept
+I want information about coffee shop.,other_query
+Explain binary classifier for my final project dry run.,ai_ml_concept
+I want information about movie ticket.,other_query
+What is the best option for grocery list?,other_query
+Please teach me singular value decomposition like a beginner student.,ai_ml_concept
+I want information about weather tomorrow.,other_query
+Can you help me with my pizza order?,other_query
+Can you write a message about music playlist?,other_query
+Please teach me gradient descent like a beginner student.,ai_ml_concept
+Can you explain principal component analysis in simple words for my AI class?,ai_ml_concept
+Can you help me with my restaurant menu?,other_query
+Can you write a message about phone bill?,other_query
+What is the best option for phone bill?,other_query
+Please remind me about rent payment.,other_query
+Please give details for football score.,other_query
+What is the best option for football score?,other_query
+How does ml workflow work in a chatbot or NLP project?,ai_ml_concept
+Please teach me part of speech like a beginner student.,ai_ml_concept
+Can you help me with my car service?,other_query
+I want information about phone bill.,other_query
+How does decision tree work in a chatbot or NLP project?,ai_ml_concept
+Can you write a message about flight booking?,other_query
+I want information about rent payment.,other_query
+Can you explain confusion matrix in simple words for my AI class?,ai_ml_concept
+How does tree model work in a chatbot or NLP project?,ai_ml_concept
+How does gradient descent in ann work in a chatbot or NLP project?,ai_ml_concept
+How does ir work in a chatbot or NLP project?,ai_ml_concept
+Please teach me logistic regression like a beginner student.,ai_ml_concept
+Explain naive bayes for my final project dry run.,ai_ml_concept
+Please teach me logistic regression like a beginner student.,ai_ml_concept
+Give me a short definition of cnn for presentation.,ai_ml_concept
+What is the best option for music playlist?,other_query
+Explain precision and recall for my final project dry run.,ai_ml_concept
+What is ml workflow and how is it used in machine learning?,ai_ml_concept
+Why is gradient descent important in AI and ML?,ai_ml_concept
+Give me a short definition of gradient descent for presentation.,ai_ml_concept
+How does gradient descent work in a chatbot or NLP project?,ai_ml_concept
+How do I manage rent payment today?,other_query
+Can you help me with my movie ticket?,other_query
+Please teach me precision and recall like a beginner student.,ai_ml_concept
+What is the best option for football score?,other_query
+Please teach me ann gradient descent like a beginner student.,ai_ml_concept
+Explain deep learning for my final project dry run.,ai_ml_concept
+How does pca work in a chatbot or NLP project?,ai_ml_concept
+Can you help me with my movie ticket?,other_query
+I have a question about laundry timing.,other_query
+Can you help me with my pizza order?,other_query
+Can you explain neural network in simple words for my AI class?,ai_ml_concept
+Why is logistic regression important in AI and ML?,ai_ml_concept
+Why is ir metrics important in AI and ML?,ai_ml_concept
+I need help understanding principal component analysis with an example.,ai_ml_concept
+Please teach me machine learning workflow like a beginner student.,ai_ml_concept
+I want information about gym membership.,other_query
+I want information about coffee shop.,other_query
+I have a question about bus schedule.,other_query
+Can you explain confusion matrix in simple words for my AI class?,ai_ml_concept
+Why is ml workflow important in AI and ML?,ai_ml_concept
+What is pca and how is it used in machine learning?,ai_ml_concept
+Give me a short definition of neural network for presentation.,ai_ml_concept
+Explain principal component analysis for my final project dry run.,ai_ml_concept
+Please give details for phone bill.,other_query
+Please give details for pizza order.,other_query
+How do I manage holiday plan today?,other_query
+How does neural network work in a chatbot or NLP project?,ai_ml_concept
+How do I manage football score today?,other_query
+What is the best option for movie ticket?,other_query
+I want information about grocery list.,other_query
+Can you write a message about shopping discount?,other_query
+How do I manage bus schedule today?,other_query
+I need help understanding vectorization with an example.,ai_ml_concept
+Why is linear regression important in AI and ML?,ai_ml_concept
+I have a question about recipe ingredients.,other_query
+I have a question about shopping discount.,other_query
+Please teach me gradient descent in ann like a beginner student.,ai_ml_concept
+What is decision tree and how is it used in machine learning?,ai_ml_concept
+I have a question about shopping discount.,other_query
+What is the best option for recipe ingredients?,other_query
+Please remind me about gym membership.,other_query
+Please give details for holiday plan.,other_query
+What is gradient descent and how is it used in machine learning?,ai_ml_concept
+What is pos tagging and how is it used in machine learning?,ai_ml_concept
+Give me a short definition of confusion matrix for presentation.,ai_ml_concept
+What is precision and how is it used in machine learning?,ai_ml_concept
+Please teach me pca like a beginner student.,ai_ml_concept
+I want information about restaurant menu.,other_query
+How does vectorization work in a chatbot or NLP project?,ai_ml_concept
+Please teach me regression like a beginner student.,ai_ml_concept
+Please teach me ai agent like a beginner student.,ai_ml_concept
+What is normalization and how is it used in machine learning?,ai_ml_concept
+Give me a short definition of cnn for presentation.,ai_ml_concept
+Can you explain ai agent in simple words for my AI class?,ai_ml_concept
+Please give details for grocery list.,other_query
+Can you write a message about football score?,other_query
+Explain precision and recall for my final project dry run.,ai_ml_concept
+What is pos tagging and how is it used in machine learning?,ai_ml_concept
+Explain overfitting for my final project dry run.,ai_ml_concept
+Please give details for phone bill.,other_query
+I want information about bus schedule.,other_query
+I need help understanding ai agent with an example.,ai_ml_concept
+What is the best option for restaurant menu?,other_query
+How does gradient descent in ann work in a chatbot or NLP project?,ai_ml_concept
+What is the best option for coffee shop?,other_query
+Can you write a message about bus schedule?,other_query
+Please remind me about football score.,other_query
+Can you write a message about gym membership?,other_query
+Please remind me about bank appointment.,other_query
+Can you explain logistic regression in simple words for my AI class?,ai_ml_concept
+Give me a short definition of precision and recall for presentation.,ai_ml_concept
+Can you explain precision and recall in simple words for my AI class?,ai_ml_concept
+Why is confusion matrix important in AI and ML?,ai_ml_concept
+How does scale data work in a chatbot or NLP project?,ai_ml_concept
+Please remind me about shopping discount.,other_query
+I need help understanding gradient descent in ann with an example.,ai_ml_concept
+I need help understanding bayes classifier with an example.,ai_ml_concept
+Can you explain true positive in simple words for my AI class?,ai_ml_concept
+I have a question about football score.,other_query
+Please give details for laundry timing.,other_query
+Why is pos tagging important in AI and ML?,ai_ml_concept
+I have a question about coffee shop.,other_query
+I want information about grocery list.,other_query
+How does clustering work in a chatbot or NLP project?,ai_ml_concept
+How do I manage holiday plan today?,other_query
+I need help understanding linear regression with an example.,ai_ml_concept
+What is the best option for music playlist?,other_query
+Can you help me with my bank appointment?,other_query
+What is the best option for football score?,other_query
+What is logistic regression and how is it used in machine learning?,ai_ml_concept
+Give me a short definition of decision tree for presentation.,ai_ml_concept
+Can you help me with my holiday plan?,other_query
+Give me a short definition of decision tree for presentation.,ai_ml_concept
+I have a question about birthday party.,other_query
+What is normalization and how is it used in machine learning?,ai_ml_concept
+Why is machine learning workflow important in AI and ML?,ai_ml_concept
+Please remind me about holiday plan.,other_query
+Please give details for car service.,other_query
+How does confusion matrix work in a chatbot or NLP project?,ai_ml_concept
+Explain pos tagging for my final project dry run.,ai_ml_concept
+How do I manage bank appointment today?,other_query
+Please remind me about rent payment.,other_query
+What is overfitting and how is it used in machine learning?,ai_ml_concept
+Explain information retrieval for my final project dry run.,ai_ml_concept
+How does ir work in a chatbot or NLP project?,ai_ml_concept
+I want information about birthday party.,other_query
+Please give details for birthday party.,other_query
+Explain normalization for my final project dry run.,ai_ml_concept
+Please teach me pos tagging like a beginner student.,ai_ml_concept
+Explain gradient descent for my final project dry run.,ai_ml_concept
+Why is pos tagging important in AI and ML?,ai_ml_concept
+Give me a short definition of overfitting for presentation.,ai_ml_concept
+What is the best option for flight booking?,other_query
+Can you write a message about pizza order?,other_query
+How does confusion matrix work in a chatbot or NLP project?,ai_ml_concept
+How does true positive work in a chatbot or NLP project?,ai_ml_concept
+Please teach me information retrieval like a beginner student.,ai_ml_concept
+Can you explain precision and recall in simple words for my AI class?,ai_ml_concept
+Please give details for coffee shop.,other_query
+How does gradient descent in ann work in a chatbot or NLP project?,ai_ml_concept
+Can you help me with my restaurant menu?,other_query
+Explain cnn for my final project dry run.,ai_ml_concept
+Please teach me overfitting like a beginner student.,ai_ml_concept
+Why is scale data important in AI and ML?,ai_ml_concept
+Please give details for bus schedule.,other_query
+Can you write a message about bank appointment?,other_query
+Please teach me vectorization like a beginner student.,ai_ml_concept
+How do I manage movie ticket today?,other_query
+Explain tf idf for my final project dry run.,ai_ml_concept
+How does precision work in a chatbot or NLP project?,ai_ml_concept
+I want information about birthday party.,other_query
+I want information about pizza order.,other_query
+Can you write a message about bus schedule?,other_query
+I have a question about holiday plan.,other_query
+How do I manage pizza order today?,other_query
+Please remind me about music playlist.,other_query
+I have a question about holiday plan.,other_query
+I need help understanding tf idf with an example.,ai_ml_concept
+Please teach me tf idf like a beginner student.,ai_ml_concept
+Please remind me about bus schedule.,other_query
+Can you write a message about bus schedule?,other_query
+Can you explain singular value decomposition in simple words for my AI class?,ai_ml_concept
+What is classification and how is it used in machine learning?,ai_ml_concept
+I have a question about bus schedule.,other_query
+Please give details for weather tomorrow.,other_query
+Please teach me naive bayes like a beginner student.,ai_ml_concept
+Why is classify important in AI and ML?,ai_ml_concept
+Can you explain neural network in simple words for my AI class?,ai_ml_concept
+Explain classify for my final project dry run.,ai_ml_concept
+What is ml workflow and how is it used in machine learning?,ai_ml_concept
+I have a question about grocery list.,other_query
+Can you write a message about holiday plan?,other_query
+I want information about laundry timing.,other_query
+I want information about bank appointment.,other_query
+Explain normalization for my final project dry run.,ai_ml_concept
+Give me a short definition of classify for presentation.,ai_ml_concept
+How do I manage bus schedule today?,other_query
+I need help understanding convolutional neural network with an example.,ai_ml_concept
+Can you help me with my rent payment?,other_query
+What is the best option for recipe ingredients?,other_query
+Can you write a message about phone bill?,other_query
+What is normalization and how is it used in machine learning?,ai_ml_concept
+Please give details for grocery list.,other_query
+How do I manage bank appointment today?,other_query
+What is the best option for phone bill?,other_query
+Please give details for holiday plan.,other_query
+Explain pos tagging for my final project dry run.,ai_ml_concept
+Explain machine learning workflow for my final project dry run.,ai_ml_concept
+I need help understanding binary classifier with an example.,ai_ml_concept
+Explain pos tagging for my final project dry run.,ai_ml_concept
+I have a question about music playlist.,other_query
+Can you help me with my rent payment?,other_query
+Can you help me with my grocery list?,other_query
+Why is scale data important in AI and ML?,ai_ml_concept
+I want information about gym membership.,other_query
+How do I manage recipe ingredients today?,other_query
+How does pca work in a chatbot or NLP project?,ai_ml_concept
+I want information about shopping discount.,other_query
+How does regression work in a chatbot or NLP project?,ai_ml_concept
+I need help understanding singular value decomposition with an example.,ai_ml_concept
+I want information about holiday plan.,other_query
+Please teach me confusion matrix like a beginner student.,ai_ml_concept
+Can you help me with my bus schedule?,other_query
+What is the best option for movie ticket?,other_query
+I need help understanding cnn with an example.,ai_ml_concept
+I want information about restaurant menu.,other_query
+What is naive bayes and how is it used in machine learning?,ai_ml_concept
+Can you help me with my shopping discount?,other_query
+I have a question about coffee shop.,other_query
+Explain overfit for my final project dry run.,ai_ml_concept
+Please teach me clustering like a beginner student.,ai_ml_concept
+What is logistic regression and how is it used in machine learning?,ai_ml_concept
+What is the best option for weather tomorrow?,other_query
+Please give details for pizza order.,other_query
+Please give details for movie ticket.,other_query
+Why is precision at k important in AI and ML?,ai_ml_concept
+Please teach me ir metrics like a beginner student.,ai_ml_concept
+Explain bayes classifier for my final project dry run.,ai_ml_concept
+Give me a short definition of scale data for presentation.,ai_ml_concept
+I want information about bus schedule.,other_query
+I need help understanding vectorization with an example.,ai_ml_concept
+What is precision and recall and how is it used in machine learning?,ai_ml_concept
+Can you explain gradient descent in simple words for my AI class?,ai_ml_concept
+Please teach me neural network like a beginner student.,ai_ml_concept
+Explain vectorization for my final project dry run.,ai_ml_concept
+Explain ml agents for my final project dry run.,ai_ml_concept
+How does pca work in a chatbot or NLP project?,ai_ml_concept
+Can you help me with my gym membership?,other_query
+Please give details for holiday plan.,other_query
+Please teach me true positive like a beginner student.,ai_ml_concept
+I want information about restaurant menu.,other_query
+I have a question about pizza order.,other_query
+Explain overfitting for my final project dry run.,ai_ml_concept
+Explain regression for my final project dry run.,ai_ml_concept
+Why is ann gradient descent important in AI and ML?,ai_ml_concept
+Explain normalization for my final project dry run.,ai_ml_concept
+What is the best option for music playlist?,other_query
+Give me a short definition of confusion matrix for presentation.,ai_ml_concept
+How do I manage football score today?,other_query
+I want information about grocery list.,other_query
+Can you write a message about gym membership?,other_query
+Can you help me with my birthday party?,other_query
+How does pca work in a chatbot or NLP project?,ai_ml_concept
+Can you explain scale data in simple words for my AI class?,ai_ml_concept
+I want information about gym membership.,other_query
+Please teach me gradient descent like a beginner student.,ai_ml_concept
+Can you explain vectorization in simple words for my AI class?,ai_ml_concept
+I want information about music playlist.,other_query
+Please give details for pizza order.,other_query
+Can you write a message about grocery list?,other_query
+How does ml agents work in a chatbot or NLP project?,ai_ml_concept
+Can you explain optimization in simple words for my AI class?,ai_ml_concept
+Can you explain svd in simple words for my AI class?,ai_ml_concept
+I have a question about gym membership.,other_query
+I want information about flight booking.,other_query
+What is convolutional neural network and how is it used in machine learning?,ai_ml_concept
+Give me a short definition of ml agents for presentation.,ai_ml_concept
+I need help understanding ml workflow with an example.,ai_ml_concept
+Can you write a message about pizza order?,other_query
+I need help understanding precision and recall with an example.,ai_ml_concept
+Can you explain normalization in simple words for my AI class?,ai_ml_concept
+I have a question about weather tomorrow.,other_query
+What is tree model and how is it used in machine learning?,ai_ml_concept
+Why is scale data important in AI and ML?,ai_ml_concept
+Give me a short definition of pos tagging for presentation.,ai_ml_concept
+I have a question about restaurant menu.,other_query
+I have a question about car service.,other_query
+I have a question about shopping discount.,other_query
+Explain gradient descent for my final project dry run.,ai_ml_concept
+Can you write a message about music playlist?,other_query
+Please teach me cnn like a beginner student.,ai_ml_concept
+I need help understanding overfitting with an example.,ai_ml_concept
+What is the best option for coffee shop?,other_query
+How do I manage birthday party today?,other_query
+Please remind me about grocery list.,other_query
+I want information about laundry timing.,other_query
+What is regression and how is it used in machine learning?,ai_ml_concept
+How do I manage shopping discount today?,other_query
+Can you write a message about gym membership?,other_query
+I need help understanding decision tree with an example.,ai_ml_concept
+What is ml workflow and how is it used in machine learning?,ai_ml_concept
+What is the best option for holiday plan?,other_query
+Please remind me about flight booking.,other_query
+Can you write a message about phone bill?,other_query
+I want information about football score.,other_query
+How do I manage gym membership today?,other_query
+Explain tf idf for my final project dry run.,ai_ml_concept
+What is the best option for bank appointment?,other_query
+Explain ml agents for my final project dry run.,ai_ml_concept
+Explain clustering for my final project dry run.,ai_ml_concept
+Give me a short definition of information retrieval for presentation.,ai_ml_concept
+Explain ai agent for my final project dry run.,ai_ml_concept
+Give me a short definition of ir for presentation.,ai_ml_concept
+Can you help me with my shopping discount?,other_query
+What is the best option for holiday plan?,other_query
+Please remind me about gym membership.,other_query
+Give me a short definition of classification for presentation.,ai_ml_concept
+Can you help me with my movie ticket?,other_query
+I need help understanding singular value decomposition with an example.,ai_ml_concept
+Please teach me precision and recall like a beginner student.,ai_ml_concept
+What is classification and how is it used in machine learning?,ai_ml_concept
+How do I manage birthday party today?,other_query
+How do I manage birthday party today?,other_query
+How do I manage flight booking today?,other_query
+Please teach me clustering like a beginner student.,ai_ml_concept
+What is clustering and how is it used in machine learning?,ai_ml_concept
+Can you explain information retrieval in simple words for my AI class?,ai_ml_concept
+Please teach me decision tree like a beginner student.,ai_ml_concept
+Explain gradient descent for my final project dry run.,ai_ml_concept
+Can you write a message about laundry timing?,other_query
+Explain neural network for my final project dry run.,ai_ml_concept
+Can you write a message about flight booking?,other_query
+I want information about gym membership.,other_query
+Please teach me regression like a beginner student.,ai_ml_concept
+I need help understanding normalization with an example.,ai_ml_concept
+Why is classification important in AI and ML?,ai_ml_concept
+Please give details for flight booking.,other_query
+I want information about phone bill.,other_query
+Please remind me about football score.,other_query
+I have a question about grocery list.,other_query
+I want information about laundry timing.,other_query
+Please give details for coffee shop.,other_query
+Can you explain classify in simple words for my AI class?,ai_ml_concept
+Explain ir metrics for my final project dry run.,ai_ml_concept
+I want information about grocery list.,other_query
+Explain binary classifier for my final project dry run.,ai_ml_concept
+How do I manage coffee shop today?,other_query
+Can you explain precision at k in simple words for my AI class?,ai_ml_concept
+Give me a short definition of ml agents for presentation.,ai_ml_concept
+Please remind me about rent payment.,other_query
+Explain gradient descent in ann for my final project dry run.,ai_ml_concept
+I want information about coffee shop.,other_query
+How does ml agents work in a chatbot or NLP project?,ai_ml_concept
+Can you explain precision and recall in simple words for my AI class?,ai_ml_concept
+What is the best option for grocery list?,other_query
+How does vectorization work in a chatbot or NLP project?,ai_ml_concept
+Can you write a message about restaurant menu?,other_query
+Explain gradient descent for my final project dry run.,ai_ml_concept
+I want information about rent payment.,other_query
+Can you help me with my coffee shop?,other_query
+Why is classification important in AI and ML?,ai_ml_concept
+Why is gradient descent important in AI and ML?,ai_ml_concept
+Can you help me with my movie ticket?,other_query
+I need help understanding svd with an example.,ai_ml_concept
+I need help understanding precision and recall with an example.,ai_ml_concept
+How does ai agent work in a chatbot or NLP project?,ai_ml_concept
+What is the best option for car service?,other_query
+Why is tree model important in AI and ML?,ai_ml_concept
+I have a question about flight booking.,other_query
+Explain gradient descent in ann for my final project dry run.,ai_ml_concept
+Can you help me with my bank appointment?,other_query
+Can you explain pca in simple words for my AI class?,ai_ml_concept
+How do I manage birthday party today?,other_query
+Please remind me about bank appointment.,other_query
+How do I manage birthday party today?,other_query
+Give me a short definition of part of speech for presentation.,ai_ml_concept
+How do I manage phone bill today?,other_query
+I want information about football score.,other_query
+Why is principal component analysis important in AI and ML?,ai_ml_concept
+Explain confusion matrix for my final project dry run.,ai_ml_concept
+How do I manage coffee shop today?,other_query
+I need help understanding ir metrics with an example.,ai_ml_concept
+I need help understanding vectorization with an example.,ai_ml_concept
+Give me a short definition of pos tagging for presentation.,ai_ml_concept
+Can you help me with my recipe ingredients?,other_query
+Give me a short definition of bayes classifier for presentation.,ai_ml_concept
+I want information about gym membership.,other_query
+Give me a short definition of normalization for presentation.,ai_ml_concept
+Please teach me machine learning workflow like a beginner student.,ai_ml_concept
+Can you write a message about coffee shop?,other_query
+Give me a short definition of part of speech for presentation.,ai_ml_concept
+Can you help me with my phone bill?,other_query
+Why is classification important in AI and ML?,ai_ml_concept
+Give me a short definition of vectorization for presentation.,ai_ml_concept
+Please teach me clustering like a beginner student.,ai_ml_concept
+Give me a short definition of ir for presentation.,ai_ml_concept
+Can you help me with my phone bill?,other_query
+What is the best option for bus schedule?,other_query
+Can you explain information retrieval in simple words for my AI class?,ai_ml_concept
+What is the best option for holiday plan?,other_query
+Can you explain naive bayes in simple words for my AI class?,ai_ml_concept
+What is decision tree and how is it used in machine learning?,ai_ml_concept
+I have a question about car service.,other_query
+Explain ir metrics for my final project dry run.,ai_ml_concept
+I need help understanding gradient descent with an example.,ai_ml_concept
+How do I manage bus schedule today?,other_query
+What is the best option for holiday plan?,other_query
+Why is deep learning important in AI and ML?,ai_ml_concept
+Explain ann gradient descent for my final project dry run.,ai_ml_concept
+Can you write a message about grocery list?,other_query
+Please remind me about bank appointment.,other_query
+I have a question about car service.,other_query
+Please teach me true positive like a beginner student.,ai_ml_concept
+Please give details for bus schedule.,other_query
+Can you help me with my movie ticket?,other_query
+Please teach me convolutional neural network like a beginner student.,ai_ml_concept
+How do I manage weather tomorrow today?,other_query
+What is classification and how is it used in machine learning?,ai_ml_concept
+I have a question about flight booking.,other_query
+What is gradient descent and how is it used in machine learning?,ai_ml_concept
+Please give details for holiday plan.,other_query
+I want information about phone bill.,other_query
+I have a question about rent payment.,other_query
+I have a question about football score.,other_query
+Can you write a message about rent payment?,other_query
+How do I manage phone bill today?,other_query
+Why is cnn important in AI and ML?,ai_ml_concept
+Explain svd for my final project dry run.,ai_ml_concept
+Can you write a message about car service?,other_query
+How does optimization work in a chatbot or NLP project?,ai_ml_concept
+What is group similar data and how is it used in machine learning?,ai_ml_concept
+Can you write a message about restaurant menu?,other_query
+Give me a short definition of gradient descent for presentation.,ai_ml_concept
+Explain pos tagging for my final project dry run.,ai_ml_concept
+What is the best option for football score?,other_query
+I have a question about movie ticket.,other_query
+Why is pca important in AI and ML?,ai_ml_concept
+Why is decision tree important in AI and ML?,ai_ml_concept
+Explain precision and recall for my final project dry run.,ai_ml_concept
+Explain decision tree for my final project dry run.,ai_ml_concept
+Please remind me about flight booking.,other_query
+Explain singular value decomposition for my final project dry run.,ai_ml_concept
+Can you help me with my football score?,other_query
+I need help understanding part of speech with an example.,ai_ml_concept
+How does confusion matrix work in a chatbot or NLP project?,ai_ml_concept
+Can you help me with my music playlist?,other_query
+Explain regression for my final project dry run.,ai_ml_concept
+I need help understanding information retrieval with an example.,ai_ml_concept
+Give me a short definition of classify for presentation.,ai_ml_concept
+I need help understanding gradient descent with an example.,ai_ml_concept
+I need help understanding classification with an example.,ai_ml_concept
+Can you help me with my movie ticket?,other_query
+What is svd and how is it used in machine learning?,ai_ml_concept
+Explain vectorization for my final project dry run.,ai_ml_concept
+I want information about birthday party.,other_query
+Give me a short definition of naive bayes for presentation.,ai_ml_concept
+I have a question about bank appointment.,other_query
+Can you explain ai agent in simple words for my AI class?,ai_ml_concept
+Give me a short definition of ml workflow for presentation.,ai_ml_concept
+How do I manage bus schedule today?,other_query
+Please give details for car service.,other_query
+Why is precision and recall important in AI and ML?,ai_ml_concept
+How do I manage phone bill today?,other_query
+What is the best option for pizza order?,other_query
+Can you write a message about football score?,other_query
+Can you explain cnn in simple words for my AI class?,ai_ml_concept
+How do I manage laundry timing today?,other_query
+How do I manage bus schedule today?,other_query
+How do I manage rent payment today?,other_query
+Can you write a message about phone bill?,other_query
+Please teach me svd like a beginner student.,ai_ml_concept
+Can you help me with my weather tomorrow?,other_query
+Please teach me vectorization like a beginner student.,ai_ml_concept
+I need help understanding tf idf with an example.,ai_ml_concept
+Please remind me about holiday plan.,other_query
+Why is ann gradient descent important in AI and ML?,ai_ml_concept
+Can you help me with my laundry timing?,other_query
+Explain tree model for my final project dry run.,ai_ml_concept
+I want information about bus schedule.,other_query
+Please teach me regression like a beginner student.,ai_ml_concept
+Please remind me about holiday plan.,other_query
+Why is scale data important in AI and ML?,ai_ml_concept
+How does normalization work in a chatbot or NLP project?,ai_ml_concept
+How does classification work in a chatbot or NLP project?,ai_ml_concept
+Can you write a message about bus schedule?,other_query
+How do I manage football score today?,other_query
+What is classification and how is it used in machine learning?,ai_ml_concept
+Give me a short definition of gradient descent for presentation.,ai_ml_concept
+Can you write a message about shopping discount?,other_query
+What is ml workflow and how is it used in machine learning?,ai_ml_concept
+Please give details for grocery list.,other_query
+Can you help me with my coffee shop?,other_query
+I want information about recipe ingredients.,other_query
+Can you help me with my grocery list?,other_query
+Why is linear regression important in AI and ML?,ai_ml_concept
+Can you explain gradient descent in simple words for my AI class?,ai_ml_concept
+Why is svd important in AI and ML?,ai_ml_concept
+I have a question about rent payment.,other_query
+How does regression work in a chatbot or NLP project?,ai_ml_concept
+Please remind me about laundry timing.,other_query
+Please remind me about holiday plan.,other_query
+What is the best option for pizza order?,other_query
+Why is vectorization important in AI and ML?,ai_ml_concept
+Please remind me about phone bill.,other_query
+I need help understanding decision tree with an example.,ai_ml_concept
+Please give details for laundry timing.,other_query
+Please remind me about gym membership.,other_query
+I need help understanding convolutional neural network with an example.,ai_ml_concept
+Can you help me with my football score?,other_query
+I have a question about laundry timing.,other_query
+Please give details for grocery list.,other_query
+What is ir and how is it used in machine learning?,ai_ml_concept
+I want information about laundry timing.,other_query
+Explain true positive for my final project dry run.,ai_ml_concept
+Give me a short definition of linear regression for presentation.,ai_ml_concept
+Please remind me about music playlist.,other_query
+What is the best option for holiday plan?,other_query
+Can you help me with my grocery list?,other_query
+Please teach me ann gradient descent like a beginner student.,ai_ml_concept
+Please give details for grocery list.,other_query
+Give me a short definition of ml agents for presentation.,ai_ml_concept
+Can you help me with my gym membership?,other_query
+What is the best option for car service?,other_query
+Please give details for football score.,other_query
+What is information retrieval and how is it used in machine learning?,ai_ml_concept
+Please give details for grocery list.,other_query
+Why is ml workflow important in AI and ML?,ai_ml_concept
+Please give details for flight booking.,other_query
+What is the best option for pizza order?,other_query
+What is logistic regression and how is it used in machine learning?,ai_ml_concept
+I want information about restaurant menu.,other_query
+How does overfit work in a chatbot or NLP project?,ai_ml_concept
+Please teach me gradient descent in ann like a beginner student.,ai_ml_concept
+What is classification and how is it used in machine learning?,ai_ml_concept
+Can you explain ml workflow in simple words for my AI class?,ai_ml_concept
+I want information about birthday party.,other_query
+Can you explain true positive in simple words for my AI class?,ai_ml_concept
+How do I manage birthday party today?,other_query
+How do I manage coffee shop today?,other_query
+Please give details for laundry timing.,other_query
+Please teach me neural network like a beginner student.,ai_ml_concept
+Can you help me with my shopping discount?,other_query
+Explain pca for my final project dry run.,ai_ml_concept
+I have a question about flight booking.,other_query
+I want information about holiday plan.,other_query
+What is the best option for music playlist?,other_query
+What is the best option for holiday plan?,other_query
+What is the best option for weather tomorrow?,other_query
+Please give details for phone bill.,other_query
+Explain normalization for my final project dry run.,ai_ml_concept
+Explain ann gradient descent for my final project dry run.,ai_ml_concept
+Please teach me true positive like a beginner student.,ai_ml_concept
+Please remind me about phone bill.,other_query
+Please give details for rent payment.,other_query
+Give me a short definition of ml agents for presentation.,ai_ml_concept
+I have a question about coffee shop.,other_query
+I need help understanding vectorization with an example.,ai_ml_concept
+Please remind me about coffee shop.,other_query
+Please remind me about movie ticket.,other_query
+Explain vectorization for my final project dry run.,ai_ml_concept
+What is naive bayes and how is it used in machine learning?,ai_ml_concept
+What is the best option for music playlist?,other_query
+Please remind me about bus schedule.,other_query
+Please teach me bayes classifier like a beginner student.,ai_ml_concept
+I have a question about bus schedule.,other_query
+Please remind me about movie ticket.,other_query
+I want information about football score.,other_query
+Please give details for coffee shop.,other_query
+Give me a short definition of precision for presentation.,ai_ml_concept
+Please remind me about grocery list.,other_query
+I need help understanding gradient descent with an example.,ai_ml_concept
+I have a question about gym membership.,other_query
+Can you explain gradient descent in ann in simple words for my AI class?,ai_ml_concept
+What is cnn and how is it used in machine learning?,ai_ml_concept
+I need help understanding naive bayes with an example.,ai_ml_concept
+Why is logistic regression important in AI and ML?,ai_ml_concept
+I need help understanding confusion matrix with an example.,ai_ml_concept
+I need help understanding classification with an example.,ai_ml_concept
+Please teach me cnn like a beginner student.,ai_ml_concept
+I have a question about movie ticket.,other_query
+I want information about phone bill.,other_query
+Please teach me ml workflow like a beginner student.,ai_ml_concept
+Can you explain svd in simple words for my AI class?,ai_ml_concept
+Can you explain precision at k in simple words for my AI class?,ai_ml_concept
+Please give details for music playlist.,other_query
+Explain normalization for my final project dry run.,ai_ml_concept
+I have a question about coffee shop.,other_query
+Give me a short definition of naive bayes for presentation.,ai_ml_concept
+What is the best option for bus schedule?,other_query
+I want information about flight booking.,other_query
+Can you write a message about pizza order?,other_query
+Please remind me about rent payment.,other_query
+Can you write a message about bank appointment?,other_query
+How does ai agent work in a chatbot or NLP project?,ai_ml_concept
+What is overfitting and how is it used in machine learning?,ai_ml_concept
+Can you write a message about coffee shop?,other_query
+Give me a short definition of decision tree for presentation.,ai_ml_concept
+Give me a short definition of scale data for presentation.,ai_ml_concept
+Why is overfit important in AI and ML?,ai_ml_concept
+Please remind me about weather tomorrow.,other_query
+What is confusion matrix and how is it used in machine learning?,ai_ml_concept
+I want information about shopping discount.,other_query
+I have a question about bank appointment.,other_query
+Explain gradient descent for my final project dry run.,ai_ml_concept
+I want information about flight booking.,other_query
+I need help understanding bayes classifier with an example.,ai_ml_concept
+I want information about phone bill.,other_query
+Explain classification for my final project dry run.,ai_ml_concept
+Can you write a message about laundry timing?,other_query
+I want information about music playlist.,other_query
+Why is decision tree important in AI and ML?,ai_ml_concept
+Can you write a message about pizza order?,other_query
+How does overfitting work in a chatbot or NLP project?,ai_ml_concept
+How do I manage restaurant menu today?,other_query
+How do I manage holiday plan today?,other_query
+Can you write a message about bus schedule?,other_query
+I have a question about grocery list.,other_query
+Can you help me with my recipe ingredients?,other_query
+I have a question about bank appointment.,other_query
+Give me a short definition of precision and recall for presentation.,ai_ml_concept
+I want information about laundry timing.,other_query
+Please give details for weather tomorrow.,other_query
+Can you write a message about shopping discount?,other_query
+Explain logistic regression for my final project dry run.,ai_ml_concept
+Explain decision tree for my final project dry run.,ai_ml_concept
+I want information about bank appointment.,other_query
+Please teach me classify like a beginner student.,ai_ml_concept
+Can you write a message about car service?,other_query
+Please teach me classification like a beginner student.,ai_ml_concept
+Please give details for music playlist.,other_query
+Please give details for birthday party.,other_query
+I have a question about grocery list.,other_query
+How does part of speech work in a chatbot or NLP project?,ai_ml_concept
+What is the best option for football score?,other_query
+Please teach me precision and recall like a beginner student.,ai_ml_concept
+Can you explain part of speech in simple words for my AI class?,ai_ml_concept
+Can you help me with my rent payment?,other_query
+I have a question about rent payment.,other_query
+How does linear regression work in a chatbot or NLP project?,ai_ml_concept
+Please teach me naive bayes like a beginner student.,ai_ml_concept
+I need help understanding information retrieval with an example.,ai_ml_concept
+Can you write a message about rent payment?,other_query
+Explain tree model for my final project dry run.,ai_ml_concept
+Why is ml agents important in AI and ML?,ai_ml_concept
+I have a question about bank appointment.,other_query
+Explain confusion matrix for my final project dry run.,ai_ml_concept
+Please remind me about music playlist.,other_query
+What is normalization and how is it used in machine learning?,ai_ml_concept
+I have a question about flight booking.,other_query
+Can you help me with my car service?,other_query
+Please teach me cnn like a beginner student.,ai_ml_concept
+Please remind me about restaurant menu.,other_query
+Please give details for holiday plan.,other_query
+I need help understanding ml workflow with an example.,ai_ml_concept
+What is the best option for birthday party?,other_query
+Can you write a message about pizza order?,other_query
+I want information about birthday party.,other_query
+Why is tree model important in AI and ML?,ai_ml_concept
+Please teach me deep learning like a beginner student.,ai_ml_concept
+Please teach me classify like a beginner student.,ai_ml_concept
+Give me a short definition of pos tagging for presentation.,ai_ml_concept
+Please remind me about bus schedule.,other_query
+I want information about holiday plan.,other_query
+I have a question about laundry timing.,other_query
+Give me a short definition of pos tagging for presentation.,ai_ml_concept
+Give me a short definition of decision tree for presentation.,ai_ml_concept
+Please remind me about laundry timing.,other_query
+I need help understanding machine learning workflow with an example.,ai_ml_concept
+What is overfitting and how is it used in machine learning?,ai_ml_concept
+Can you help me with my grocery list?,other_query
+Explain tf idf for my final project dry run.,ai_ml_concept
+Explain part of speech for my final project dry run.,ai_ml_concept
+Please remind me about restaurant menu.,other_query
+Can you write a message about football score?,other_query
+Please remind me about holiday plan.,other_query
+I want information about weather tomorrow.,other_query
+How do I manage music playlist today?,other_query
+How do I manage rent payment today?,other_query
+How does normalization work in a chatbot or NLP project?,ai_ml_concept
+Explain clustering for my final project dry run.,ai_ml_concept
+Can you write a message about movie ticket?,other_query
+I have a question about grocery list.,other_query
+I want information about gym membership.,other_query
+I have a question about grocery list.,other_query
+What is ann gradient descent and how is it used in machine learning?,ai_ml_concept
+Why is clustering important in AI and ML?,ai_ml_concept
+Please give details for rent payment.,other_query
+Please give details for pizza order.,other_query
+I have a question about movie ticket.,other_query
+Why is normalization important in AI and ML?,ai_ml_concept
+Why is binary classifier important in AI and ML?,ai_ml_concept
+What is the best option for pizza order?,other_query
+What is ann gradient descent and how is it used in machine learning?,ai_ml_concept
+Please remind me about birthday party.,other_query
+Please give details for bank appointment.,other_query
+Please give details for coffee shop.,other_query
+What is gradient descent and how is it used in machine learning?,ai_ml_concept
+Please remind me about holiday plan.,other_query
+Please remind me about shopping discount.,other_query
+What is information retrieval and how is it used in machine learning?,ai_ml_concept
+I want information about phone bill.,other_query
+How do I manage holiday plan today?,other_query
+Please teach me precision and recall like a beginner student.,ai_ml_concept
+Can you explain naive bayes in simple words for my AI class?,ai_ml_concept
+Please give details for holiday plan.,other_query
+I have a question about weather tomorrow.,other_query
+Can you help me with my bus schedule?,other_query
+Please give details for laundry timing.,other_query
+Give me a short definition of optimization for presentation.,ai_ml_concept
+How do I manage music playlist today?,other_query
+I have a question about football score.,other_query
+Can you explain ir in simple words for my AI class?,ai_ml_concept
+Why is classify important in AI and ML?,ai_ml_concept
+Can you explain gradient descent in ann in simple words for my AI class?,ai_ml_concept
+Can you write a message about phone bill?,other_query
+Please teach me information retrieval like a beginner student.,ai_ml_concept
+I have a question about laundry timing.,other_query
+How does ml workflow work in a chatbot or NLP project?,ai_ml_concept
+I have a question about recipe ingredients.,other_query
+What is the best option for bus schedule?,other_query
+How do I manage car service today?,other_query
+Can you explain gradient descent in ann in simple words for my AI class?,ai_ml_concept
+Give me a short definition of ir metrics for presentation.,ai_ml_concept
+Can you help me with my coffee shop?,other_query
+I need help understanding clustering with an example.,ai_ml_concept
+How does cnn work in a chatbot or NLP project?,ai_ml_concept
+Please teach me precision and recall like a beginner student.,ai_ml_concept
+What is neural network and how is it used in machine learning?,ai_ml_concept
+I need help understanding true positive with an example.,ai_ml_concept
+What is the best option for restaurant menu?,other_query
+Please give details for shopping discount.,other_query
+Explain vectorization for my final project dry run.,ai_ml_concept
+Explain precision for my final project dry run.,ai_ml_concept
+Can you help me with my phone bill?,other_query
+Please remind me about birthday party.,other_query
+What is normalization and how is it used in machine learning?,ai_ml_concept
+I want information about bank appointment.,other_query
+I want information about shopping discount.,other_query
+Please give details for car service.,other_query
+Please give details for recipe ingredients.,other_query
+How does naive bayes work in a chatbot or NLP project?,ai_ml_concept
+Please give details for pizza order.,other_query
+Can you write a message about laundry timing?,other_query
+I have a question about movie ticket.,other_query
+I want information about movie ticket.,other_query
+How does ml agents work in a chatbot or NLP project?,ai_ml_concept
+Can you write a message about gym membership?,other_query
+I want information about car service.,other_query
+What is the best option for holiday plan?,other_query
+Explain normalization for my final project dry run.,ai_ml_concept
+Please teach me optimization like a beginner student.,ai_ml_concept
+What is the best option for bank appointment?,other_query
+Explain part of speech for my final project dry run.,ai_ml_concept
+What is the best option for flight booking?,other_query
+Can you explain vectorization in simple words for my AI class?,ai_ml_concept
+Explain information retrieval for my final project dry run.,ai_ml_concept
+Please teach me overfit like a beginner student.,ai_ml_concept
+Why is singular value decomposition important in AI and ML?,ai_ml_concept
+How do I manage music playlist today?,other_query
+What is the best option for movie ticket?,other_query
+How do I manage birthday party today?,other_query
+I have a question about bus schedule.,other_query
+Please remind me about car service.,other_query
+Can you write a message about flight booking?,other_query
+What is the best option for recipe ingredients?,other_query
+Can you write a message about rent payment?,other_query
+Explain ir metrics for my final project dry run.,ai_ml_concept
+Please remind me about laundry timing.,other_query
+Explain clustering for my final project dry run.,ai_ml_concept
+Can you explain pca in simple words for my AI class?,ai_ml_concept
+Can you explain pos tagging in simple words for my AI class?,ai_ml_concept
+Can you explain gradient descent in simple words for my AI class?,ai_ml_concept
+Why is information retrieval important in AI and ML?,ai_ml_concept
+Please remind me about holiday plan.,other_query
+I need help understanding regression with an example.,ai_ml_concept
+Please give details for bank appointment.,other_query
+What is the best option for bank appointment?,other_query
+Please give details for grocery list.,other_query
+Please teach me overfitting like a beginner student.,ai_ml_concept
+Please remind me about football score.,other_query
+What is the best option for shopping discount?,other_query
+How does overfitting work in a chatbot or NLP project?,ai_ml_concept
+Why is naive bayes important in AI and ML?,ai_ml_concept
+Explain gradient descent for my final project dry run.,ai_ml_concept
+What is gradient descent and how is it used in machine learning?,ai_ml_concept
+Why is scale data important in AI and ML?,ai_ml_concept
+Please remind me about gym membership.,other_query
+What is the best option for grocery list?,other_query
+I need help understanding naive bayes with an example.,ai_ml_concept
+I have a question about bus schedule.,other_query
+I need help understanding optimization with an example.,ai_ml_concept
+What is group similar data and how is it used in machine learning?,ai_ml_concept
+Why is vectorization important in AI and ML?,ai_ml_concept
+Can you help me with my movie ticket?,other_query
+I need help understanding machine learning workflow with an example.,ai_ml_concept
+Why is optimization important in AI and ML?,ai_ml_concept
+What is the best option for bus schedule?,other_query
+Please teach me information retrieval like a beginner student.,ai_ml_concept
+Can you help me with my movie ticket?,other_query
+Please teach me precision like a beginner student.,ai_ml_concept
+Please give details for movie ticket.,other_query
+What is the best option for weather tomorrow?,other_query
+Why is ml agents important in AI and ML?,ai_ml_concept
+How do I manage music playlist today?,other_query
+Can you help me with my movie ticket?,other_query
+Please give details for recipe ingredients.,other_query
+Why is convolutional neural network important in AI and ML?,ai_ml_concept
+Can you explain precision at k in simple words for my AI class?,ai_ml_concept
+Can you explain binary classifier in simple words for my AI class?,ai_ml_concept
+Explain convolutional neural network for my final project dry run.,ai_ml_concept
+Explain confusion matrix for my final project dry run.,ai_ml_concept
+Please teach me convolutional neural network like a beginner student.,ai_ml_concept
+I have a question about rent payment.,other_query
+Please remind me about flight booking.,other_query
+Can you explain cnn in simple words for my AI class?,ai_ml_concept
+Please teach me cnn like a beginner student.,ai_ml_concept
+What is the best option for music playlist?,other_query
+Why is ml agents important in AI and ML?,ai_ml_concept
+What is pca and how is it used in machine learning?,ai_ml_concept
+I want information about phone bill.,other_query
+I want information about bank appointment.,other_query
+Give me a short definition of decision tree for presentation.,ai_ml_concept
+Can you write a message about grocery list?,other_query
+Why is clustering important in AI and ML?,ai_ml_concept
+Please give details for pizza order.,other_query
+Please give details for music playlist.,other_query
+Please teach me true positive like a beginner student.,ai_ml_concept
+Please give details for rent payment.,other_query
+Can you help me with my birthday party?,other_query
+How does linear regression work in a chatbot or NLP project?,ai_ml_concept
+What is information retrieval and how is it used in machine learning?,ai_ml_concept
+Can you write a message about gym membership?,other_query
+Please teach me cnn like a beginner student.,ai_ml_concept
+Please teach me pos tagging like a beginner student.,ai_ml_concept
+What is ir and how is it used in machine learning?,ai_ml_concept
+How do I manage restaurant menu today?,other_query
+I need help understanding information retrieval with an example.,ai_ml_concept
+Can you write a message about birthday party?,other_query
+I have a question about bank appointment.,other_query
+Can you write a message about flight booking?,other_query
+What is svd and how is it used in machine learning?,ai_ml_concept
+Explain ir metrics for my final project dry run.,ai_ml_concept
+Please remind me about recipe ingredients.,other_query
+I need help understanding information retrieval with an example.,ai_ml_concept
+Can you explain normalization in simple words for my AI class?,ai_ml_concept
+What is the best option for gym membership?,other_query
+Can you write a message about bus schedule?,other_query
+Please remind me about weather tomorrow.,other_query
+Can you write a message about movie ticket?,other_query
+What is the best option for weather tomorrow?,other_query
+Can you write a message about football score?,other_query
+I need help understanding gradient descent with an example.,ai_ml_concept
+Can you help me with my laundry timing?,other_query
+Can you write a message about gym membership?,other_query
+What is the best option for grocery list?,other_query
+Please remind me about birthday party.,other_query
+Give me a short definition of ann gradient descent for presentation.,ai_ml_concept
+Give me a short definition of bayes classifier for presentation.,ai_ml_concept
+I want information about bank appointment.,other_query
+Give me a short definition of overfitting for presentation.,ai_ml_concept
+I need help understanding ml workflow with an example.,ai_ml_concept
+Please give details for gym membership.,other_query
+Give me a short definition of ir metrics for presentation.,ai_ml_concept
+I need help understanding cnn with an example.,ai_ml_concept
+I need help understanding gradient descent in ann with an example.,ai_ml_concept
+How does overfitting work in a chatbot or NLP project?,ai_ml_concept
+Please give details for coffee shop.,other_query
+Can you write a message about phone bill?,other_query
+What is gradient descent in ann and how is it used in machine learning?,ai_ml_concept
+Please give details for birthday party.,other_query
+Give me a short definition of naive bayes for presentation.,ai_ml_concept
+Please teach me regression like a beginner student.,ai_ml_concept
+Why is cnn important in AI and ML?,ai_ml_concept
+Give me a short definition of pca for presentation.,ai_ml_concept
+Explain tf idf for my final project dry run.,ai_ml_concept
+I need help understanding ml workflow with an example.,ai_ml_concept
+I need help understanding deep learning with an example.,ai_ml_concept
+Please give details for rent payment.,other_query
+What is vectorization and how is it used in machine learning?,ai_ml_concept
+Can you explain overfit in simple words for my AI class?,ai_ml_concept
+Please remind me about bus schedule.,other_query
+Explain tf idf for my final project dry run.,ai_ml_concept
+I have a question about laundry timing.,other_query
+What is the best option for football score?,other_query
+I need help understanding neural network with an example.,ai_ml_concept
+I want information about car service.,other_query
+Please remind me about birthday party.,other_query
+Can you help me with my movie ticket?,other_query
+How do I manage bank appointment today?,other_query
+Can you explain optimization in simple words for my AI class?,ai_ml_concept
+Explain vectorization for my final project dry run.,ai_ml_concept
+Explain ml workflow for my final project dry run.,ai_ml_concept
+Why is principal component analysis important in AI and ML?,ai_ml_concept
+Please give details for restaurant menu.,other_query
+Can you help me with my shopping discount?,other_query
+Why is tf idf important in AI and ML?,ai_ml_concept
+Can you help me with my football score?,other_query
+Please remind me about gym membership.,other_query
+I have a question about bus schedule.,other_query
+Can you help me with my laundry timing?,other_query
+Can you explain classify in simple words for my AI class?,ai_ml_concept
+Can you help me with my car service?,other_query
+Give me a short definition of cnn for presentation.,ai_ml_concept
+Can you write a message about shopping discount?,other_query
+How does logistic regression work in a chatbot or NLP project?,ai_ml_concept
+I need help understanding classification with an example.,ai_ml_concept
+Can you explain ir in simple words for my AI class?,ai_ml_concept
+How do I manage rent payment today?,other_query
+What is the best option for restaurant menu?,other_query
+Why is tree model important in AI and ML?,ai_ml_concept
+Give me a short definition of ai agent for presentation.,ai_ml_concept
+What is clustering and how is it used in machine learning?,ai_ml_concept
+Can you help me with my music playlist?,other_query
+What is the best option for holiday plan?,other_query
+How do I manage movie ticket today?,other_query
+Can you help me with my grocery list?,other_query
+Can you write a message about weather tomorrow?,other_query
+Can you explain vectorization in simple words for my AI class?,ai_ml_concept
+How does tree model work in a chatbot or NLP project?,ai_ml_concept
+How does vectorization work in a chatbot or NLP project?,ai_ml_concept
+Please teach me scale data like a beginner student.,ai_ml_concept
+I have a question about phone bill.,other_query
+Can you write a message about shopping discount?,other_query
+Give me a short definition of true positive for presentation.,ai_ml_concept
+I want information about laundry timing.,other_query
+What is the best option for weather tomorrow?,other_query
+What is the best option for birthday party?,other_query
+How does normalization work in a chatbot or NLP project?,ai_ml_concept
+What is the best option for bus schedule?,other_query
+Explain singular value decomposition for my final project dry run.,ai_ml_concept
+What is the best option for recipe ingredients?,other_query
+Can you explain classification in simple words for my AI class?,ai_ml_concept
+Can you write a message about shopping discount?,other_query
+What is the best option for music playlist?,other_query
+I need help understanding principal component analysis with an example.,ai_ml_concept
+Can you help me with my coffee shop?,other_query
+Please give details for bank appointment.,other_query
+How do I manage phone bill today?,other_query
+Explain part of speech for my final project dry run.,ai_ml_concept
+I want information about shopping discount.,other_query
+What is the best option for gym membership?,other_query
+What is the best option for bank appointment?,other_query
+How does gradient descent work in a chatbot or NLP project?,ai_ml_concept
+How do I manage bus schedule today?,other_query
+What is convolutional neural network and how is it used in machine learning?,ai_ml_concept
+How do I manage flight booking today?,other_query
+Please teach me classify like a beginner student.,ai_ml_concept
+I have a question about flight booking.,other_query
+How do I manage birthday party today?,other_query
+I have a question about pizza order.,other_query
+I need help understanding confusion matrix with an example.,ai_ml_concept
+What is binary classifier and how is it used in machine learning?,ai_ml_concept
+What is the best option for pizza order?,other_query
+How do I manage car service today?,other_query
+Explain ir metrics for my final project dry run.,ai_ml_concept
+Please remind me about music playlist.,other_query
+Please give details for weather tomorrow.,other_query
+What is ml workflow and how is it used in machine learning?,ai_ml_concept
+How do I manage birthday party today?,other_query
+Why is confusion matrix important in AI and ML?,ai_ml_concept
+Please remind me about birthday party.,other_query
+I want information about bus schedule.,other_query
+Explain precision and recall for my final project dry run.,ai_ml_concept
+What is pca and how is it used in machine learning?,ai_ml_concept
+I have a question about pizza order.,other_query
+Give me a short definition of linear regression for presentation.,ai_ml_concept
+I need help understanding singular value decomposition with an example.,ai_ml_concept
+What is the best option for pizza order?,other_query
+Please teach me pos tagging like a beginner student.,ai_ml_concept
+Why is confusion matrix important in AI and ML?,ai_ml_concept
+Please teach me regression like a beginner student.,ai_ml_concept
+How does ann gradient descent work in a chatbot or NLP project?,ai_ml_concept
+Can you write a message about phone bill?,other_query
+Please teach me principal component analysis like a beginner student.,ai_ml_concept
+What is the best option for bank appointment?,other_query
+I want information about restaurant menu.,other_query
+Give me a short definition of normalization for presentation.,ai_ml_concept
+Please teach me naive bayes like a beginner student.,ai_ml_concept
+Can you help me with my birthday party?,other_query
+Please teach me ir metrics like a beginner student.,ai_ml_concept
+Please teach me information retrieval like a beginner student.,ai_ml_concept
+How do I manage shopping discount today?,other_query
+What is the best option for holiday plan?,other_query
+Can you help me with my flight booking?,other_query
+Why is neural network important in AI and ML?,ai_ml_concept
+Please give details for bus schedule.,other_query
+Give me a short definition of precision at k for presentation.,ai_ml_concept
+What is normalization and how is it used in machine learning?,ai_ml_concept
+Explain gradient descent for my final project dry run.,ai_ml_concept
+What is normalization and how is it used in machine learning?,ai_ml_concept
+Explain overfitting for my final project dry run.,ai_ml_concept
+How do I manage laundry timing today?,other_query
+Can you explain ml workflow in simple words for my AI class?,ai_ml_concept
+What is the best option for phone bill?,other_query
+I need help understanding ir metrics with an example.,ai_ml_concept
+Please give details for bank appointment.,other_query
+Please give details for bank appointment.,other_query
+I need help understanding optimization with an example.,ai_ml_concept
+How do I manage laundry timing today?,other_query
+What is the best option for recipe ingredients?,other_query
+Explain naive bayes for my final project dry run.,ai_ml_concept
+I have a question about pizza order.,other_query
+How do I manage phone bill today?,other_query
+Why is classify important in AI and ML?,ai_ml_concept
+What is ann gradient descent and how is it used in machine learning?,ai_ml_concept
+I need help understanding neural network with an example.,ai_ml_concept
+Please teach me ml agents like a beginner student.,ai_ml_concept
+Explain decision tree for my final project dry run.,ai_ml_concept
+Can you write a message about shopping discount?,other_query
+Give me a short definition of vectorization for presentation.,ai_ml_concept
+What is the best option for shopping discount?,other_query
+I need help understanding gradient descent with an example.,ai_ml_concept
+How does vectorization work in a chatbot or NLP project?,ai_ml_concept
